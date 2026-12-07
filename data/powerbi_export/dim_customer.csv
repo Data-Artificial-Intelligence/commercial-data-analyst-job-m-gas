@@ -1,0 +1,1001 @@
+customer_id,name,location,agent_id,signup_date,segment,agent_name,agent_region
+1,Dickson Mwikali,Mathare,8,2026-01-07,High Value,Anna Otieno,Nairobi East
+2,Miriam Abdullahi,Kawangware,18,2026-04-25,High Value,Prof Njenga Mwendwa,Nairobi East
+3,Joshua Jomo,Kawangware,1,2026-02-10,At Risk,James Kigen,Kiambu
+4,Mutuku Ahmed,Kibera,9,2026-07-15,High Value,Eng Ronald Mutuku,Kiambu
+5,Mrs Christine Mohamed,Kawangware,3,2026-04-02,High Value,Harrison Kuria,Nairobi East
+6,Rev Ann Ouma,Ruai,2,2026-05-18,At Risk,Caroline Kanini,Nairobi East
+7,Kipruto Karanja,Kawangware,3,2026-06-10,High Value,Harrison Kuria,Nairobi East
+8,Shadrack Githaiga,Mathare,19,2026-01-18,High Value,Kenneth Wanyonyi,Nairobi East
+9,Odhiambo Kibet,Ruai,10,2026-03-01,Churned,Caroline Wangila,Nairobi East
+10,Asha Wamalwa,Kawangware,9,2026-04-04,High Value,Eng Ronald Mutuku,Kiambu
+11,Edward Naibei,Kibera,12,2026-03-10,High Value,Rev Kyalo Khisa,Kiambu
+12,Hon Caroline Saitoti,Mathare,20,2026-05-17,At Risk,Hon Lucy Simiyu,Nairobi East
+13,Samson Wangeci,Mathare,15,2026-06-13,High Value,Idris Cherotich,Kiambu
+14,Dr Stephen Wanjiku,Mathare,11,2026-07-18,At Risk,Mercy Kamau,Kiambu
+15,Benson Maina,Kibera,2,2026-04-13,At Risk,Caroline Kanini,Nairobi East
+16,Pastor Emily Gachoki,Mathare,7,2026-05-26,Churned,Julius Mutai,Nairobi East
+17,Mr Gabriel Onyango,Mathare,16,2026-06-14,High Value,Winfred Mwangi,Nairobi West
+18,Yusuf Muthoka,Kawangware,9,2026-07-10,High Value,Eng Ronald Mutuku,Kiambu
+19,Ms Purity Wanjiku,Kawangware,19,2026-05-30,High Value,Kenneth Wanyonyi,Nairobi East
+20,Jerono Mwania,Ruai,8,2026-02-05,Churned,Anna Otieno,Nairobi East
+21,Sylivia Khaemba,Mathare,3,2026-01-29,At Risk,Harrison Kuria,Nairobi East
+22,Noel Miriti,Ruai,14,2026-04-09,High Value,Ms Judith Thuku,Nairobi East
+23,Belinda Murithi,Kibera,17,2026-05-22,High Value,Edith Wakio,Nairobi East
+24,Elizabeth Njambi,Kawangware,18,2026-07-16,At Risk,Prof Njenga Mwendwa,Nairobi East
+25,Zakayo Robert,Kibera,4,2026-02-10,High Value,Benson Mohamed,Kiambu
+26,Josephine Osman,Kibera,9,2026-07-15,Churned,Eng Ronald Mutuku,Kiambu
+27,Brendah Munywoki,Mathare,10,2026-05-10,At Risk,Caroline Wangila,Nairobi East
+28,Hon Kevin Mutua,Kibera,5,2026-02-11,High Value,Christine Ndirangu,Nairobi West
+29,Isaack Ali,Kawangware,20,2026-01-05,High Value,Hon Lucy Simiyu,Nairobi East
+30,Maurice Kibiwott,Kibera,10,2026-03-03,High Value,Caroline Wangila,Nairobi East
+31,Derick Hassan,Mathare,3,2026-01-18,At Risk,Harrison Kuria,Nairobi East
+32,Isaack Njoroge,Kawangware,5,2026-05-21,At Risk,Christine Ndirangu,Nairobi West
+33,Humphrey Rono,Mathare,17,2026-04-19,Churned,Edith Wakio,Nairobi East
+34,Brendah Ekai,Kawangware,10,2026-06-21,High Value,Caroline Wangila,Nairobi East
+35,Emmanuel Rotich,Mathare,15,2026-04-26,Churned,Idris Cherotich,Kiambu
+36,Valentine Wachira,Mathare,8,2026-01-06,High Value,Anna Otieno,Nairobi East
+37,Ian Adhiambo,Kibera,19,2026-01-19,High Value,Kenneth Wanyonyi,Nairobi East
+38,Rose Nyabuto,Kibera,8,2026-01-09,High Value,Anna Otieno,Nairobi East
+39,Leah Otieno,Mathare,17,2026-06-21,High Value,Edith Wakio,Nairobi East
+40,Clinton Hussein,Ruai,18,2026-05-27,High Value,Prof Njenga Mwendwa,Nairobi East
+41,Rukia Maina,Kibera,8,2026-04-15,At Risk,Anna Otieno,Nairobi East
+42,Lilian Said,Ruai,4,2026-04-01,At Risk,Benson Mohamed,Kiambu
+43,Daniel Ogada,Kibera,15,2026-01-14,Churned,Idris Cherotich,Kiambu
+44,Henry Abdullahi,Mathare,2,2026-03-28,High Value,Caroline Kanini,Nairobi East
+45,Steven Akinyi,Ruai,7,2026-04-25,High Value,Julius Mutai,Nairobi East
+46,Rebecca Awuor,Ruai,6,2026-03-05,High Value,Emmanuel Makori,Nairobi East
+47,Pastor Loice Odhiambo,Kibera,18,2026-06-16,High Value,Prof Njenga Mwendwa,Nairobi East
+48,Liban Kamau,Ruai,3,2026-03-02,Churned,Harrison Kuria,Nairobi East
+49,Hon Mercyline Omondi,Mathare,16,2026-04-13,High Value,Winfred Mwangi,Nairobi West
+50,Ruth Mutai,Ruai,13,2026-04-10,High Value,Odhiambo Juma,Kiambu
+51,Dr Lilian Adhiambo,Ruai,10,2026-07-07,High Value,Caroline Wangila,Nairobi East
+52,Agnes Wamuyu,Kibera,5,2026-02-25,High Value,Christine Ndirangu,Nairobi West
+53,David Maingi,Mathare,11,2026-05-30,High Value,Mercy Kamau,Kiambu
+54,Muli Chebon,Kibera,2,2026-01-21,Churned,Caroline Kanini,Nairobi East
+55,Prof Ibrahim Said,Kibera,20,2026-03-02,High Value,Hon Lucy Simiyu,Nairobi East
+56,Loice Kivuva,Kibera,19,2026-06-02,High Value,Kenneth Wanyonyi,Nairobi East
+57,Catherine Wakio,Kawangware,14,2026-05-25,At Risk,Ms Judith Thuku,Nairobi East
+58,Priscah Aluoch,Mathare,9,2026-07-03,High Value,Eng Ronald Mutuku,Kiambu
+59,Alice Ratemo,Kawangware,9,2026-06-21,High Value,Eng Ronald Mutuku,Kiambu
+60,Bishop Meshack Said,Kibera,15,2026-07-12,High Value,Idris Cherotich,Kiambu
+61,Purity Nandwa,Kibera,15,2026-05-25,At Risk,Idris Cherotich,Kiambu
+62,Fred Odhiambo,Kawangware,18,2026-03-09,High Value,Prof Njenga Mwendwa,Nairobi East
+63,Mrs Faith Muriuki,Mathare,3,2026-04-05,Churned,Harrison Kuria,Nairobi East
+64,Bishop Kelvin Kabiru,Kibera,15,2026-06-30,At Risk,Idris Cherotich,Kiambu
+65,Neema Maina,Mathare,18,2026-06-19,High Value,Prof Njenga Mwendwa,Nairobi East
+66,Moraa Adan,Mathare,9,2026-01-28,High Value,Eng Ronald Mutuku,Kiambu
+67,Annet Moraa,Mathare,9,2026-02-23,High Value,Eng Ronald Mutuku,Kiambu
+68,Stanley Joseph,Kibera,9,2026-03-06,High Value,Eng Ronald Mutuku,Kiambu
+69,Sis Susan Kibet,Kawangware,14,2026-01-12,At Risk,Ms Judith Thuku,Nairobi East
+70,Musyoka Mutua,Ruai,5,2026-03-09,At Risk,Christine Ndirangu,Nairobi West
+71,Dr Carolyne Ibrahim,Kibera,18,2026-05-24,At Risk,Prof Njenga Mwendwa,Nairobi East
+72,Ms Mary Kipkirui,Kibera,3,2026-06-26,Churned,Harrison Kuria,Nairobi East
+73,Dalmas Maina,Mathare,12,2026-02-07,High Value,Rev Kyalo Khisa,Kiambu
+74,Sheila Hassan,Mathare,2,2026-01-11,High Value,Caroline Kanini,Nairobi East
+75,Ms Rachel Chepkoech,Ruai,8,2026-04-01,At Risk,Anna Otieno,Nairobi East
+76,Gladys Musyoki,Mathare,20,2026-03-02,At Risk,Hon Lucy Simiyu,Nairobi East
+77,Yvonne Mbui,Ruai,14,2026-07-08,High Value,Ms Judith Thuku,Nairobi East
+78,Geoffrey Farah,Ruai,8,2026-06-29,High Value,Anna Otieno,Nairobi East
+79,Simon Mwiti,Ruai,2,2026-02-26,Churned,Caroline Kanini,Nairobi East
+80,Ann Ngui,Kibera,12,2026-02-28,High Value,Rev Kyalo Khisa,Kiambu
+81,Mark Macharia,Kawangware,7,2026-03-13,High Value,Julius Mutai,Nairobi East
+82,Paul Owino,Kawangware,12,2026-04-13,At Risk,Rev Kyalo Khisa,Kiambu
+83,Enock Kibet,Kawangware,1,2026-03-08,High Value,James Kigen,Kiambu
+84,Wanjiru Kibor,Kawangware,2,2026-04-22,High Value,Caroline Kanini,Nairobi East
+85,Mercy Rono,Ruai,14,2026-05-11,At Risk,Ms Judith Thuku,Nairobi East
+86,Faith Langat,Kibera,19,2026-01-12,High Value,Kenneth Wanyonyi,Nairobi East
+87,Veronica Kibet,Kawangware,17,2026-05-18,Churned,Edith Wakio,Nairobi East
+88,Jackson Mutembei,Kawangware,14,2026-06-20,High Value,Ms Judith Thuku,Nairobi East
+89,John Ochieng,Kawangware,4,2026-03-18,At Risk,Benson Mohamed,Kiambu
+90,Makau Mutisya,Mathare,14,2026-06-28,High Value,Ms Judith Thuku,Nairobi East
+91,Rev Anthony Wambui,Kawangware,7,2026-04-08,High Value,Julius Mutai,Nairobi East
+92,Faith Wanyonyi,Kawangware,13,2026-01-01,High Value,Odhiambo Juma,Kiambu
+93,Mr Alphonce Ouma,Kawangware,7,2026-05-29,High Value,Julius Mutai,Nairobi East
+94,Hannah Awuor,Ruai,15,2026-06-22,High Value,Idris Cherotich,Kiambu
+95,Muriuki Mburu,Kawangware,6,2026-03-14,At Risk,Emmanuel Makori,Nairobi East
+96,Mohammed Gacheru,Kawangware,3,2026-07-12,At Risk,Harrison Kuria,Nairobi East
+97,Loice Jumba,Kibera,8,2026-02-07,At Risk,Anna Otieno,Nairobi East
+98,Eng Ismael Mohamed,Ruai,8,2026-06-06,Churned,Anna Otieno,Nairobi East
+99,Mugambi Wahome,Ruai,14,2026-05-28,Churned,Ms Judith Thuku,Nairobi East
+100,Eng Ann Bii,Kibera,16,2026-02-07,High Value,Winfred Mwangi,Nairobi West
+101,Brenda Mwangi,Ruai,4,2026-02-26,At Risk,Benson Mohamed,Kiambu
+102,Victor Ombati,Mathare,2,2026-02-01,High Value,Caroline Kanini,Nairobi East
+103,Isaac Jepkorir,Kawangware,15,2026-05-24,At Risk,Idris Cherotich,Kiambu
+104,Prof Victor Wanjiru,Ruai,15,2026-07-04,At Risk,Idris Cherotich,Kiambu
+105,Hon Lilian Maina,Ruai,18,2026-02-10,High Value,Prof Njenga Mwendwa,Nairobi East
+106,Hon Isaac Mugo,Ruai,9,2026-06-13,At Risk,Eng Ronald Mutuku,Kiambu
+107,Kipkosgei Kimathi,Mathare,8,2026-01-20,High Value,Anna Otieno,Nairobi East
+108,Sharon Mule,Mathare,9,2026-05-19,High Value,Eng Ronald Mutuku,Kiambu
+109,Amina Apondi,Mathare,5,2026-06-27,High Value,Christine Ndirangu,Nairobi West
+110,Sharon Munene,Ruai,3,2026-03-26,High Value,Harrison Kuria,Nairobi East
+111,Walter Munene,Kibera,14,2026-04-18,High Value,Ms Judith Thuku,Nairobi East
+112,James Rioba,Kawangware,19,2026-01-02,High Value,Kenneth Wanyonyi,Nairobi East
+113,Margaret Nyawira,Mathare,13,2026-04-18,Churned,Odhiambo Juma,Kiambu
+114,Winnie Orina,Kibera,16,2026-04-22,High Value,Winfred Mwangi,Nairobi West
+115,Dancan Mathenge,Mathare,13,2026-06-23,High Value,Odhiambo Juma,Kiambu
+116,Dennis Muriithi,Kibera,15,2026-06-09,Churned,Idris Cherotich,Kiambu
+117,Elly Kendi,Kibera,13,2026-06-19,High Value,Odhiambo Juma,Kiambu
+118,Alexander Kipkurui,Kibera,14,2026-04-29,High Value,Ms Judith Thuku,Nairobi East
+119,Sheila Ogutu,Kawangware,9,2026-02-24,High Value,Eng Ronald Mutuku,Kiambu
+120,Rev Gloria Muchiri,Ruai,11,2026-04-08,At Risk,Mercy Kamau,Kiambu
+121,Alice Galgalo,Kibera,9,2026-05-01,At Risk,Eng Ronald Mutuku,Kiambu
+122,Karanja Njeri,Kibera,12,2026-01-18,High Value,Rev Kyalo Khisa,Kiambu
+123,Simon Cheptoo,Mathare,1,2026-02-21,Churned,James Kigen,Kiambu
+124,Purity Ouma,Mathare,8,2026-06-21,High Value,Anna Otieno,Nairobi East
+125,Rev Maina Njeru,Mathare,15,2026-07-16,At Risk,Idris Cherotich,Kiambu
+126,Maureen Rop,Mathare,20,2026-07-11,At Risk,Hon Lucy Simiyu,Nairobi East
+127,Eng Solomon Wambua,Ruai,10,2026-01-07,High Value,Caroline Wangila,Nairobi East
+128,Enock Langat,Mathare,13,2026-02-20,Churned,Odhiambo Juma,Kiambu
+129,Prof Jeremiah Kimani,Kibera,4,2026-03-19,At Risk,Benson Mohamed,Kiambu
+130,Elizabeth Mwangi,Ruai,19,2026-03-30,At Risk,Kenneth Wanyonyi,Nairobi East
+131,Christopher Muthoka,Kibera,12,2026-06-15,High Value,Rev Kyalo Khisa,Kiambu
+132,Hassan Muema,Kawangware,14,2026-01-28,At Risk,Ms Judith Thuku,Nairobi East
+133,Jacinta Mbugua,Kawangware,15,2026-04-22,At Risk,Idris Cherotich,Kiambu
+134,Eng Elizabeth Gakii,Ruai,20,2026-05-18,At Risk,Hon Lucy Simiyu,Nairobi East
+135,Dr Kinyua Ahmed,Kawangware,14,2026-06-01,At Risk,Ms Judith Thuku,Nairobi East
+136,Bishop Maina Wanyama,Ruai,8,2026-01-23,At Risk,Anna Otieno,Nairobi East
+137,Dr Eric Mukiri,Ruai,8,2026-05-26,At Risk,Anna Otieno,Nairobi East
+138,Geoffrey Sheikh,Ruai,11,2026-03-25,High Value,Mercy Kamau,Kiambu
+139,Pastor Yvonne Kipkosgei,Kawangware,7,2026-03-08,High Value,Julius Mutai,Nairobi East
+140,Benard Oyoo,Kibera,20,2026-03-12,At Risk,Hon Lucy Simiyu,Nairobi East
+141,Ambrose Odiwuor,Ruai,17,2026-01-22,Churned,Edith Wakio,Nairobi East
+142,Ian Mutethia,Ruai,16,2026-03-03,High Value,Winfred Mwangi,Nairobi West
+143,Hon Derick Kinyanjui,Mathare,15,2026-01-24,At Risk,Idris Cherotich,Kiambu
+144,Kevin Irungu,Kawangware,13,2026-03-20,At Risk,Odhiambo Juma,Kiambu
+145,Vincent Macharia,Kawangware,16,2026-03-30,High Value,Winfred Mwangi,Nairobi West
+146,Sis Mercy Atieno,Kawangware,12,2026-03-11,At Risk,Rev Kyalo Khisa,Kiambu
+147,Dr Akinyi Maina,Kibera,8,2026-02-19,High Value,Anna Otieno,Nairobi East
+148,Hon Halima Mwende,Mathare,18,2026-06-26,Churned,Prof Njenga Mwendwa,Nairobi East
+149,Mirriam Waweru,Kawangware,7,2026-03-12,At Risk,Julius Mutai,Nairobi East
+150,Mr Bakari Issak,Kawangware,4,2026-03-17,At Risk,Benson Mohamed,Kiambu
+151,Pastor Mary Njoki,Mathare,6,2026-07-01,High Value,Emmanuel Makori,Nairobi East
+152,Pastor Boaz Wavinya,Kawangware,9,2026-01-14,High Value,Eng Ronald Mutuku,Kiambu
+153,Sis Rael Mutisya,Kibera,5,2026-07-12,At Risk,Christine Ndirangu,Nairobi West
+154,Ambrose Osman,Ruai,1,2026-05-01,High Value,James Kigen,Kiambu
+155,Gladys Mohamed,Ruai,11,2026-01-14,High Value,Mercy Kamau,Kiambu
+156,Rev Achieng Chumba,Kibera,4,2026-04-13,At Risk,Benson Mohamed,Kiambu
+157,Melvine Katana,Mathare,19,2026-01-14,At Risk,Kenneth Wanyonyi,Nairobi East
+158,Mrs Mercy Mwaura,Kibera,19,2026-01-22,Churned,Kenneth Wanyonyi,Nairobi East
+159,Fr Mohamed Njuguna,Mathare,18,2026-06-05,At Risk,Prof Njenga Mwendwa,Nairobi East
+160,Eng Vivian Chepkemoi,Ruai,17,2026-04-24,High Value,Edith Wakio,Nairobi East
+161,Prof Patricia Koome,Kibera,10,2026-01-16,High Value,Caroline Wangila,Nairobi East
+162,Stacy Kiprono,Kibera,7,2026-03-09,At Risk,Julius Mutai,Nairobi East
+163,Jacob Angwenyi,Mathare,6,2026-05-22,High Value,Emmanuel Makori,Nairobi East
+164,Eng Teresia Yego,Ruai,1,2026-06-26,High Value,James Kigen,Kiambu
+165,Joseph Mohamed,Ruai,10,2026-03-15,High Value,Caroline Wangila,Nairobi East
+166,Lucy Mohamed,Mathare,3,2026-03-09,At Risk,Harrison Kuria,Nairobi East
+167,Nancy Mungai,Mathare,14,2026-02-27,High Value,Ms Judith Thuku,Nairobi East
+168,Nafula Ahmed,Mathare,9,2026-01-19,At Risk,Eng Ronald Mutuku,Kiambu
+169,Michael Chepkoech,Ruai,10,2026-05-26,High Value,Caroline Wangila,Nairobi East
+170,Kariuki Kathure,Kawangware,4,2026-03-19,High Value,Benson Mohamed,Kiambu
+171,Lydiah Wanjiku,Kibera,17,2026-04-23,High Value,Edith Wakio,Nairobi East
+172,Sharon Mohamed,Kibera,14,2026-06-04,At Risk,Ms Judith Thuku,Nairobi East
+173,Millicent Kibor,Kibera,3,2026-06-22,High Value,Harrison Kuria,Nairobi East
+174,Rev Annet Achieng,Ruai,9,2026-07-15,High Value,Eng Ronald Mutuku,Kiambu
+175,Reuben Mutheu,Ruai,17,2026-03-13,At Risk,Edith Wakio,Nairobi East
+176,Gloria Ibrahim,Ruai,16,2026-05-01,Churned,Winfred Mwangi,Nairobi West
+177,Njoroge Juma,Kawangware,11,2026-01-27,High Value,Mercy Kamau,Kiambu
+178,Aron Wangari,Ruai,14,2026-03-15,At Risk,Ms Judith Thuku,Nairobi East
+179,Hon Mercy Mumbi,Kawangware,18,2026-01-23,High Value,Prof Njenga Mwendwa,Nairobi East
+180,Milka Obonyo,Kibera,11,2026-07-17,High Value,Mercy Kamau,Kiambu
+181,Gladys Cherotich,Kawangware,18,2026-01-14,High Value,Prof Njenga Mwendwa,Nairobi East
+182,Fr Festus Munene,Kibera,20,2026-06-10,At Risk,Hon Lucy Simiyu,Nairobi East
+183,Kamau Nanjala,Ruai,7,2026-02-03,High Value,Julius Mutai,Nairobi East
+184,Kiprono Kiplangat,Mathare,16,2026-06-11,High Value,Winfred Mwangi,Nairobi West
+185,Maina Kurgat,Ruai,6,2026-01-04,High Value,Emmanuel Makori,Nairobi East
+186,Francis Brian,Kibera,3,2026-01-30,High Value,Harrison Kuria,Nairobi East
+187,Dr Charles Cherono,Kawangware,5,2026-07-03,High Value,Christine Ndirangu,Nairobi West
+188,Fr Salim Farah,Ruai,14,2026-05-01,At Risk,Ms Judith Thuku,Nairobi East
+189,Mrs Pauline Wekesa,Mathare,18,2026-02-18,High Value,Prof Njenga Mwendwa,Nairobi East
+190,Paul Boru,Kawangware,3,2026-04-17,High Value,Harrison Kuria,Nairobi East
+191,Prof Salma Nkatha,Ruai,1,2026-03-18,High Value,James Kigen,Kiambu
+192,Damaris Karisa,Kawangware,5,2026-05-04,High Value,Christine Ndirangu,Nairobi West
+193,Mercy Kipkurui,Kawangware,18,2026-04-07,At Risk,Prof Njenga Mwendwa,Nairobi East
+194,Timothy Mutua,Ruai,7,2026-03-03,Churned,Julius Mutai,Nairobi East
+195,Rashid Kiprop,Kawangware,8,2026-04-16,Churned,Anna Otieno,Nairobi East
+196,Mr David Kimani,Mathare,16,2026-04-08,At Risk,Winfred Mwangi,Nairobi West
+197,Kevin Mwiti,Kawangware,16,2026-02-02,Churned,Winfred Mwangi,Nairobi West
+198,Pastor Damaris Owino,Ruai,4,2026-04-23,Churned,Benson Mohamed,Kiambu
+199,Benjamin Njoki,Mathare,1,2026-04-15,At Risk,James Kigen,Kiambu
+200,Francis Cheruiyot,Ruai,3,2026-03-09,High Value,Harrison Kuria,Nairobi East
+201,Mariam Karanja,Ruai,3,2026-06-22,Churned,Harrison Kuria,Nairobi East
+202,Hillary Khaemba,Kibera,11,2026-07-14,At Risk,Mercy Kamau,Kiambu
+203,Ruth Mwirigi,Mathare,20,2026-06-11,High Value,Hon Lucy Simiyu,Nairobi East
+204,Achieng Wechuli,Kibera,3,2026-01-26,High Value,Harrison Kuria,Nairobi East
+205,Stanley Mzungu,Kibera,15,2026-03-18,High Value,Idris Cherotich,Kiambu
+206,Prof Simon Nyongesa,Kawangware,11,2026-03-17,At Risk,Mercy Kamau,Kiambu
+207,Mary Katana,Mathare,14,2026-05-16,High Value,Ms Judith Thuku,Nairobi East
+208,Faith Odhiambo,Mathare,6,2026-06-06,High Value,Emmanuel Makori,Nairobi East
+209,Gloria Juma,Ruai,16,2026-02-06,Churned,Winfred Mwangi,Nairobi West
+210,Fr James Otieno,Ruai,9,2026-06-20,High Value,Eng Ronald Mutuku,Kiambu
+211,Joan Irungu,Ruai,10,2026-02-10,At Risk,Caroline Wangila,Nairobi East
+212,Jael Cheruiyot,Ruai,12,2026-03-18,Churned,Rev Kyalo Khisa,Kiambu
+213,Fr James Maina,Ruai,9,2026-03-19,High Value,Eng Ronald Mutuku,Kiambu
+214,Brian Muema,Kawangware,16,2026-04-08,High Value,Winfred Mwangi,Nairobi West
+215,Elizabeth Gitari,Kibera,19,2026-06-29,High Value,Kenneth Wanyonyi,Nairobi East
+216,Mercy Adhiambo,Ruai,13,2026-05-25,High Value,Odhiambo Juma,Kiambu
+217,Yussuf Mumo,Kawangware,10,2026-02-28,At Risk,Caroline Wangila,Nairobi East
+218,Prof Njoki Mwendwa,Mathare,8,2026-06-08,At Risk,Anna Otieno,Nairobi East
+219,Simon Nyabuto,Kawangware,4,2026-06-15,Churned,Benson Mohamed,Kiambu
+220,Prof Charity Odhiambo,Kibera,15,2026-04-04,High Value,Idris Cherotich,Kiambu
+221,David Njambi,Mathare,10,2026-04-17,High Value,Caroline Wangila,Nairobi East
+222,Paul Tanui,Kawangware,5,2026-04-04,At Risk,Christine Ndirangu,Nairobi West
+223,Nancy Wainaina,Kawangware,6,2026-05-04,High Value,Emmanuel Makori,Nairobi East
+224,Mary Cherono,Mathare,4,2026-01-20,High Value,Benson Mohamed,Kiambu
+225,Richard Mohamed,Kibera,13,2026-05-23,Churned,Odhiambo Juma,Kiambu
+226,Akinyi Ngigi,Ruai,13,2026-05-18,High Value,Odhiambo Juma,Kiambu
+227,Brian Adan,Ruai,12,2026-06-22,At Risk,Rev Kyalo Khisa,Kiambu
+228,Khadija Mwanzia,Kibera,12,2026-03-01,High Value,Rev Kyalo Khisa,Kiambu
+229,Mike Wafula,Mathare,20,2026-05-24,Churned,Hon Lucy Simiyu,Nairobi East
+230,Halima Mumbi,Ruai,3,2026-04-29,At Risk,Harrison Kuria,Nairobi East
+231,Anyango Maina,Ruai,4,2026-01-10,High Value,Benson Mohamed,Kiambu
+232,Margret Musa,Ruai,4,2026-05-18,High Value,Benson Mohamed,Kiambu
+233,Hon Nicholas Chepkirui,Ruai,15,2026-07-10,High Value,Idris Cherotich,Kiambu
+234,Irine Ogweno,Kibera,19,2026-02-09,At Risk,Kenneth Wanyonyi,Nairobi East
+235,Jacob Wachira,Kawangware,16,2026-03-13,At Risk,Winfred Mwangi,Nairobi West
+236,Joseph Gitau,Kibera,7,2026-03-02,High Value,Julius Mutai,Nairobi East
+237,Prof Mary Hussein,Kibera,12,2026-06-15,High Value,Rev Kyalo Khisa,Kiambu
+238,Muli Kahindi,Kibera,13,2026-02-01,High Value,Odhiambo Juma,Kiambu
+239,Ivone Musau,Kibera,7,2026-06-02,At Risk,Julius Mutai,Nairobi East
+240,Millicent Wangila,Mathare,11,2026-02-02,High Value,Mercy Kamau,Kiambu
+241,Joan Maingi,Mathare,3,2026-05-22,At Risk,Harrison Kuria,Nairobi East
+242,Grace Karimi,Kibera,8,2026-02-07,High Value,Anna Otieno,Nairobi East
+243,Davis Chebon,Kawangware,9,2026-02-07,Churned,Eng Ronald Mutuku,Kiambu
+244,Mwangi Langat,Kibera,6,2026-01-07,High Value,Emmanuel Makori,Nairobi East
+245,James Wanjiku,Kawangware,12,2026-03-02,At Risk,Rev Kyalo Khisa,Kiambu
+246,Pastor Joyce Cheyech,Ruai,1,2026-01-14,High Value,James Kigen,Kiambu
+247,Bishop Joseph Ali,Ruai,17,2026-01-17,High Value,Edith Wakio,Nairobi East
+248,Susan Rugut,Mathare,12,2026-01-28,High Value,Rev Kyalo Khisa,Kiambu
+249,Sis Julia Otieno,Kawangware,20,2026-07-20,High Value,Hon Lucy Simiyu,Nairobi East
+250,Bishop Odhiambo Odhiambo,Ruai,15,2026-01-08,At Risk,Idris Cherotich,Kiambu
+251,Ali Biwott,Ruai,13,2026-01-28,High Value,Odhiambo Juma,Kiambu
+252,Jackson Odhiambo,Mathare,3,2026-03-24,Churned,Harrison Kuria,Nairobi East
+253,Judith Muthike,Kawangware,3,2026-06-09,High Value,Harrison Kuria,Nairobi East
+254,Evance Njenga,Ruai,13,2026-05-16,Churned,Odhiambo Juma,Kiambu
+255,Jepkosgei Mwikali,Mathare,17,2026-01-26,At Risk,Edith Wakio,Nairobi East
+256,Violet Rotich,Kawangware,14,2026-02-28,High Value,Ms Judith Thuku,Nairobi East
+257,Damaris Ali,Kawangware,15,2026-07-06,High Value,Idris Cherotich,Kiambu
+258,Dr Odhiambo Onyango,Mathare,14,2026-03-07,High Value,Ms Judith Thuku,Nairobi East
+259,Eng Shadrack Bundi,Ruai,16,2026-01-22,High Value,Winfred Mwangi,Nairobi West
+260,Silas Mwende,Kibera,4,2026-04-06,At Risk,Benson Mohamed,Kiambu
+261,Kimeu Abdullahi,Kibera,19,2026-05-24,Churned,Kenneth Wanyonyi,Nairobi East
+262,Stephen Akinyi,Kibera,14,2026-06-20,High Value,Ms Judith Thuku,Nairobi East
+263,Wilson Muhia,Mathare,10,2026-04-01,At Risk,Caroline Wangila,Nairobi East
+264,Dr Charles Mbuthia,Kawangware,5,2026-02-27,At Risk,Christine Ndirangu,Nairobi West
+265,Hon Elosy Mugo,Mathare,18,2026-07-15,High Value,Prof Njenga Mwendwa,Nairobi East
+266,Mr Vincent Ibrahim,Kibera,14,2026-07-16,At Risk,Ms Judith Thuku,Nairobi East
+267,Elijah Wanjiru,Kibera,20,2026-06-27,Churned,Hon Lucy Simiyu,Nairobi East
+268,Eng Samwel Njenga,Kawangware,6,2026-07-15,High Value,Emmanuel Makori,Nairobi East
+269,Sis Doris Kiptoo,Ruai,12,2026-02-06,High Value,Rev Kyalo Khisa,Kiambu
+270,Eng Melvine Mutua,Kibera,3,2026-06-12,High Value,Harrison Kuria,Nairobi East
+271,Eng Moureen Akoth,Kawangware,17,2026-04-18,High Value,Edith Wakio,Nairobi East
+272,Pastor Akinyi Chepchumba,Kibera,6,2026-07-04,High Value,Emmanuel Makori,Nairobi East
+273,Dr Pauline Mwangi,Kibera,2,2026-07-13,High Value,Caroline Kanini,Nairobi East
+274,Gordon Langat,Ruai,3,2026-06-19,High Value,Harrison Kuria,Nairobi East
+275,Selina Irungu,Kibera,20,2026-03-11,High Value,Hon Lucy Simiyu,Nairobi East
+276,Makokha Otieno,Ruai,12,2026-03-14,High Value,Rev Kyalo Khisa,Kiambu
+277,Irene Muhumed,Ruai,17,2026-01-12,At Risk,Edith Wakio,Nairobi East
+278,Mercy Yego,Mathare,20,2026-02-22,High Value,Hon Lucy Simiyu,Nairobi East
+279,Rose Muia,Kibera,5,2026-03-16,At Risk,Christine Ndirangu,Nairobi West
+280,Brian Okoth,Mathare,1,2026-04-21,High Value,James Kigen,Kiambu
+281,Chris Mwendwa,Kawangware,13,2026-02-28,High Value,Odhiambo Juma,Kiambu
+282,Pastor Dorine Mwangi,Ruai,3,2026-07-09,High Value,Harrison Kuria,Nairobi East
+283,Christine Abdirahman,Ruai,1,2026-01-20,High Value,James Kigen,Kiambu
+284,Philomena Mose,Kawangware,19,2026-06-13,High Value,Kenneth Wanyonyi,Nairobi East
+285,Ms Veronicah Kipyegon,Ruai,4,2026-03-25,High Value,Benson Mohamed,Kiambu
+286,Agnes Masinde,Ruai,12,2026-01-28,High Value,Rev Kyalo Khisa,Kiambu
+287,Faith Mmbone,Kawangware,19,2026-01-21,High Value,Kenneth Wanyonyi,Nairobi East
+288,Diana Muriithi,Kibera,11,2026-07-19,High Value,Mercy Kamau,Kiambu
+289,Emily Nekesa,Mathare,17,2026-05-16,At Risk,Edith Wakio,Nairobi East
+290,Eng Ibrahim Ochieng,Mathare,12,2026-06-15,High Value,Rev Kyalo Khisa,Kiambu
+291,Pastor Njeri Mutua,Mathare,4,2026-02-20,High Value,Benson Mohamed,Kiambu
+292,Stephen Ndung'u,Ruai,3,2026-07-17,High Value,Harrison Kuria,Nairobi East
+293,Lydia Ogutu,Ruai,15,2026-07-14,At Risk,Idris Cherotich,Kiambu
+294,Fr Billy Kwamboka,Kawangware,19,2026-06-09,At Risk,Kenneth Wanyonyi,Nairobi East
+295,Mercy Cheyech,Kawangware,5,2026-05-01,High Value,Christine Ndirangu,Nairobi West
+296,Simon Kitonga,Kibera,9,2026-04-01,High Value,Eng Ronald Mutuku,Kiambu
+297,Wanjiru Khalif,Kawangware,10,2026-01-10,High Value,Caroline Wangila,Nairobi East
+298,Laureen Kiptum,Ruai,10,2026-01-24,High Value,Caroline Wangila,Nairobi East
+299,Nancy Opiyo,Ruai,15,2026-07-09,High Value,Idris Cherotich,Kiambu
+300,Simon Paul,Ruai,19,2026-03-24,At Risk,Kenneth Wanyonyi,Nairobi East
+301,Philis Njiru,Kibera,17,2026-01-16,High Value,Edith Wakio,Nairobi East
+302,Mary Athman,Mathare,11,2026-01-22,Churned,Mercy Kamau,Kiambu
+303,Mr Makokha Mutie,Mathare,2,2026-04-23,High Value,Caroline Kanini,Nairobi East
+304,Hon Njoki Hussein,Ruai,12,2026-03-14,High Value,Rev Kyalo Khisa,Kiambu
+305,Rev Victor Akinyi,Kawangware,11,2026-01-14,At Risk,Mercy Kamau,Kiambu
+306,Everlyne Baya,Kawangware,3,2026-05-23,High Value,Harrison Kuria,Nairobi East
+307,Gabriel Abdi,Mathare,9,2026-06-18,At Risk,Eng Ronald Mutuku,Kiambu
+308,Quinter Wambugu,Kawangware,11,2026-06-19,High Value,Mercy Kamau,Kiambu
+309,Khadija Mohamed,Ruai,10,2026-06-28,Churned,Caroline Wangila,Nairobi East
+310,Dr Mercy Koech,Ruai,5,2026-01-22,High Value,Christine Ndirangu,Nairobi West
+311,Hassan Achieng,Kibera,11,2026-06-21,At Risk,Mercy Kamau,Kiambu
+312,Bishop Kipruto Wanyonyi,Kawangware,14,2026-01-05,High Value,Ms Judith Thuku,Nairobi East
+313,Kassim Bahati,Mathare,6,2026-03-29,Churned,Emmanuel Makori,Nairobi East
+314,Wendy Ambani,Kawangware,8,2026-02-09,Churned,Anna Otieno,Nairobi East
+315,Hon Wycliffe Chepkemoi,Kibera,4,2026-05-19,High Value,Benson Mohamed,Kiambu
+316,Dorcas Ochieng,Ruai,11,2026-06-08,Churned,Mercy Kamau,Kiambu
+317,Prof Japheth Aoko,Mathare,5,2026-06-27,High Value,Christine Ndirangu,Nairobi West
+318,Sis Cynthia Muendo,Ruai,15,2026-04-04,High Value,Idris Cherotich,Kiambu
+319,Ann Juma,Mathare,20,2026-07-11,High Value,Hon Lucy Simiyu,Nairobi East
+320,Prof Amina Ndiritu,Mathare,18,2026-07-20,High Value,Prof Njenga Mwendwa,Nairobi East
+321,Ms Moraa Kiprono,Ruai,12,2026-05-27,At Risk,Rev Kyalo Khisa,Kiambu
+322,Muriuki Mohammed,Ruai,10,2026-05-09,At Risk,Caroline Wangila,Nairobi East
+323,Victor Maina,Kawangware,6,2026-06-04,At Risk,Emmanuel Makori,Nairobi East
+324,Fr Kipchirchir Ibrahim,Kibera,2,2026-04-06,At Risk,Caroline Kanini,Nairobi East
+325,Ms Elizabeth Karuga,Mathare,17,2026-03-14,Churned,Edith Wakio,Nairobi East
+326,Chepkoech Onyango,Ruai,9,2026-05-12,High Value,Eng Ronald Mutuku,Kiambu
+327,Rhoda Abdi,Kawangware,3,2026-02-26,Churned,Harrison Kuria,Nairobi East
+328,Erick Akello,Kawangware,1,2026-04-12,High Value,James Kigen,Kiambu
+329,Lucky Gitonga,Mathare,8,2026-01-21,High Value,Anna Otieno,Nairobi East
+330,Morris Edin,Kawangware,1,2026-01-26,High Value,James Kigen,Kiambu
+331,David Osman,Mathare,5,2026-03-15,High Value,Christine Ndirangu,Nairobi West
+332,Prof Faith Chepkoech,Kibera,16,2026-01-02,High Value,Winfred Mwangi,Nairobi West
+333,Samwel Adan,Ruai,9,2026-02-08,High Value,Eng Ronald Mutuku,Kiambu
+334,Ms Melvine Wanyonyi,Kibera,4,2026-03-02,At Risk,Benson Mohamed,Kiambu
+335,Edwin Kiprotich,Ruai,2,2026-06-13,High Value,Caroline Kanini,Nairobi East
+336,Milkah Muchira,Kibera,3,2026-05-08,High Value,Harrison Kuria,Nairobi East
+337,Fr David Ouma,Kawangware,17,2026-07-03,High Value,Edith Wakio,Nairobi East
+338,Gilbert Mohamed,Ruai,14,2026-04-01,High Value,Ms Judith Thuku,Nairobi East
+339,Rev Kevin Juma,Kawangware,6,2026-01-22,At Risk,Emmanuel Makori,Nairobi East
+340,Emmanuel Thuku,Kibera,3,2026-05-20,Churned,Harrison Kuria,Nairobi East
+341,Emmanuel Ahmed,Ruai,13,2026-01-12,Churned,Odhiambo Juma,Kiambu
+342,Prof Evans Wambui,Kibera,12,2026-01-05,High Value,Rev Kyalo Khisa,Kiambu
+343,John Ngatia,Kibera,12,2026-06-18,High Value,Rev Kyalo Khisa,Kiambu
+344,Centrine Wamalwa,Kibera,19,2026-03-27,At Risk,Kenneth Wanyonyi,Nairobi East
+345,Eng James Kimanthi,Ruai,12,2026-06-14,High Value,Rev Kyalo Khisa,Kiambu
+346,Mary Mbuthia,Ruai,16,2026-02-04,At Risk,Winfred Mwangi,Nairobi West
+347,Leah Otieno,Kibera,2,2026-01-12,High Value,Caroline Kanini,Nairobi East
+348,Faith Kigen,Ruai,11,2026-05-12,Churned,Mercy Kamau,Kiambu
+349,James Maina,Kawangware,9,2026-06-15,High Value,Eng Ronald Mutuku,Kiambu
+350,Nyongesa Makokha,Kawangware,12,2026-01-13,Churned,Rev Kyalo Khisa,Kiambu
+351,Vivian Kimani,Ruai,9,2026-04-05,High Value,Eng Ronald Mutuku,Kiambu
+352,Joseph Ireri,Mathare,15,2026-04-09,Churned,Idris Cherotich,Kiambu
+353,Bishop Simon Kirimi,Kawangware,16,2026-04-05,At Risk,Winfred Mwangi,Nairobi West
+354,Faith Mwenda,Mathare,3,2026-01-21,At Risk,Harrison Kuria,Nairobi East
+355,Rev Monicah Kiprop,Kawangware,18,2026-01-27,High Value,Prof Njenga Mwendwa,Nairobi East
+356,Brian Ochieng,Mathare,10,2026-06-04,High Value,Caroline Wangila,Nairobi East
+357,Stephen Juma,Ruai,15,2026-01-11,High Value,Idris Cherotich,Kiambu
+358,Enock Cheptoo,Ruai,9,2026-01-15,At Risk,Eng Ronald Mutuku,Kiambu
+359,Rev Saida Muli,Kibera,12,2026-07-11,High Value,Rev Kyalo Khisa,Kiambu
+360,Joel Muriithi,Kibera,5,2026-06-23,At Risk,Christine Ndirangu,Nairobi West
+361,Dr Boaz Nanjala,Kawangware,5,2026-07-19,High Value,Christine Ndirangu,Nairobi West
+362,Bishop Eliud Ouma,Mathare,12,2026-05-26,High Value,Rev Kyalo Khisa,Kiambu
+363,Kinyanjui Mwende,Kibera,15,2026-04-06,Churned,Idris Cherotich,Kiambu
+364,Fr Robert Jepkoech,Kawangware,19,2026-04-04,High Value,Kenneth Wanyonyi,Nairobi East
+365,Rev Eunice Cheruiyot,Mathare,9,2026-01-30,High Value,Eng Ronald Mutuku,Kiambu
+366,Monicah Mungai,Kawangware,16,2026-05-24,High Value,Winfred Mwangi,Nairobi West
+367,Sandra Ali,Kawangware,9,2026-02-24,At Risk,Eng Ronald Mutuku,Kiambu
+368,Asha Korir,Ruai,16,2026-02-04,High Value,Winfred Mwangi,Nairobi West
+369,Damaris Nganga,Kawangware,6,2026-04-24,Churned,Emmanuel Makori,Nairobi East
+370,Sammy Guyo,Kawangware,12,2026-05-21,At Risk,Rev Kyalo Khisa,Kiambu
+371,Hon Selina Oginga,Mathare,10,2026-07-02,Churned,Caroline Wangila,Nairobi East
+372,Mrs Frida Oluoch,Mathare,12,2026-02-01,High Value,Rev Kyalo Khisa,Kiambu
+373,Ms Millicent Ouma,Kawangware,8,2026-01-07,At Risk,Anna Otieno,Nairobi East
+374,Juma Jelimo,Kibera,15,2026-05-22,At Risk,Idris Cherotich,Kiambu
+375,Sis Cynthia Njambi,Ruai,3,2026-07-03,High Value,Harrison Kuria,Nairobi East
+376,Victor Mwaura,Kawangware,14,2026-01-19,At Risk,Ms Judith Thuku,Nairobi East
+377,Cleophas Kimeli,Kawangware,3,2026-06-24,High Value,Harrison Kuria,Nairobi East
+378,Boniface Nyakundi,Mathare,5,2026-07-19,Churned,Christine Ndirangu,Nairobi West
+379,Shaban Thuku,Mathare,5,2026-01-15,High Value,Christine Ndirangu,Nairobi West
+380,Mary Macharia,Kawangware,10,2026-03-24,High Value,Caroline Wangila,Nairobi East
+381,Hon Nicodemus Njoki,Mathare,17,2026-01-21,Churned,Edith Wakio,Nairobi East
+382,Harriet Nekesa,Kibera,18,2026-06-10,High Value,Prof Njenga Mwendwa,Nairobi East
+383,Ms Elizabeth Muturi,Mathare,17,2026-06-01,At Risk,Edith Wakio,Nairobi East
+384,Mercy Muli,Kawangware,6,2026-07-04,At Risk,Emmanuel Makori,Nairobi East
+385,Rev Vivian Wanjiku,Kibera,19,2026-01-08,High Value,Kenneth Wanyonyi,Nairobi East
+386,Mariam Wanyoike,Ruai,19,2026-02-23,High Value,Kenneth Wanyonyi,Nairobi East
+387,Stanley Mbatha,Kawangware,20,2026-05-08,At Risk,Hon Lucy Simiyu,Nairobi East
+388,Jane Githinji,Kawangware,10,2026-06-25,High Value,Caroline Wangila,Nairobi East
+389,Brian Njeru,Ruai,15,2026-01-16,High Value,Idris Cherotich,Kiambu
+390,Pastor Kemunto Mwende,Mathare,14,2026-02-22,High Value,Ms Judith Thuku,Nairobi East
+391,Teresa Onyango,Ruai,11,2026-03-23,Churned,Mercy Kamau,Kiambu
+392,Ms Joyce Kinya,Kibera,5,2026-05-12,At Risk,Christine Ndirangu,Nairobi West
+393,Onyango Nyambura,Ruai,11,2026-02-01,High Value,Mercy Kamau,Kiambu
+394,Sarah Okello,Ruai,8,2026-01-13,High Value,Anna Otieno,Nairobi East
+395,Lucy Cheyech,Kawangware,20,2026-02-10,High Value,Hon Lucy Simiyu,Nairobi East
+396,Eng Yussuf Wairimu,Ruai,7,2026-05-08,At Risk,Julius Mutai,Nairobi East
+397,Mary Kithinji,Kibera,16,2026-05-08,Churned,Winfred Mwangi,Nairobi West
+398,Esther Kazungu,Kawangware,13,2026-03-03,High Value,Odhiambo Juma,Kiambu
+399,Florence Gacheri,Ruai,2,2026-05-07,High Value,Caroline Kanini,Nairobi East
+400,Rev Brian Abdikadir,Mathare,10,2026-01-28,High Value,Caroline Wangila,Nairobi East
+401,Gladys Mutinda,Kawangware,9,2026-07-15,At Risk,Eng Ronald Mutuku,Kiambu
+402,Nyaboke Kahindi,Mathare,2,2026-05-26,High Value,Caroline Kanini,Nairobi East
+403,Amos Karani,Ruai,12,2026-01-19,High Value,Rev Kyalo Khisa,Kiambu
+404,Sharon Mohamed,Kibera,18,2026-06-09,High Value,Prof Njenga Mwendwa,Nairobi East
+405,Dr Mercyline Githinji,Kawangware,5,2026-04-11,Churned,Christine Ndirangu,Nairobi West
+406,Rev David Muthini,Mathare,18,2026-07-13,Churned,Prof Njenga Mwendwa,Nairobi East
+407,Gladys Kipkoech,Kibera,20,2026-05-09,High Value,Hon Lucy Simiyu,Nairobi East
+408,Sarah Rotich,Ruai,2,2026-03-27,High Value,Caroline Kanini,Nairobi East
+409,Eng Jackline Njoroge,Kawangware,5,2026-05-12,At Risk,Christine Ndirangu,Nairobi West
+410,Enock Muli,Kawangware,20,2026-04-11,High Value,Hon Lucy Simiyu,Nairobi East
+411,Sabina Njoki,Ruai,19,2026-05-11,High Value,Kenneth Wanyonyi,Nairobi East
+412,Abdallah Gatwiri,Kawangware,19,2026-01-05,High Value,Kenneth Wanyonyi,Nairobi East
+413,Christine Wambui,Kibera,4,2026-05-30,Churned,Benson Mohamed,Kiambu
+414,Grace Atieno,Mathare,20,2026-06-17,High Value,Hon Lucy Simiyu,Nairobi East
+415,Dr Mohamed Nzomo,Ruai,2,2026-02-13,High Value,Caroline Kanini,Nairobi East
+416,Maina Kipchumba,Kibera,5,2026-03-04,At Risk,Christine Ndirangu,Nairobi West
+417,Samwel Chumo,Mathare,7,2026-03-22,High Value,Julius Mutai,Nairobi East
+418,Suleiman Mambo,Ruai,14,2026-04-16,At Risk,Ms Judith Thuku,Nairobi East
+419,Hon Elizabeth Maina,Kawangware,2,2026-05-13,At Risk,Caroline Kanini,Nairobi East
+420,Clinton Mmbone,Ruai,16,2026-03-22,High Value,Winfred Mwangi,Nairobi West
+421,Peter Murithi,Kawangware,18,2026-04-01,High Value,Prof Njenga Mwendwa,Nairobi East
+422,Lydia Mwangi,Kawangware,20,2026-03-05,High Value,Hon Lucy Simiyu,Nairobi East
+423,Prof Mercy Ndwiga,Mathare,8,2026-03-18,Churned,Anna Otieno,Nairobi East
+424,Dr Wanjiku Murithi,Kawangware,16,2026-03-31,High Value,Winfred Mwangi,Nairobi West
+425,Elijah Mukundi,Ruai,10,2026-06-23,High Value,Caroline Wangila,Nairobi East
+426,Feisal Cherono,Kawangware,13,2026-07-17,At Risk,Odhiambo Juma,Kiambu
+427,Prof Patrick Bett,Kawangware,2,2026-07-02,High Value,Caroline Kanini,Nairobi East
+428,Felistus Cherono,Mathare,15,2026-07-11,At Risk,Idris Cherotich,Kiambu
+429,Rev Livingstone Ochieng,Kawangware,7,2026-03-11,At Risk,Julius Mutai,Nairobi East
+430,Ibrahim Adhiambo,Mathare,5,2026-07-09,High Value,Christine Ndirangu,Nairobi West
+431,Joe Chepngetich,Mathare,8,2026-05-16,High Value,Anna Otieno,Nairobi East
+432,Kelvin Korir,Kibera,2,2026-03-26,High Value,Caroline Kanini,Nairobi East
+433,Brenda Kemei,Ruai,5,2026-05-21,High Value,Christine Ndirangu,Nairobi West
+434,Gilbert Ndanu,Kawangware,16,2026-02-21,High Value,Winfred Mwangi,Nairobi West
+435,Collins Okoth,Mathare,10,2026-07-16,At Risk,Caroline Wangila,Nairobi East
+436,Kibet Wambua,Ruai,18,2026-01-10,At Risk,Prof Njenga Mwendwa,Nairobi East
+437,Tony Nyangaresi,Ruai,6,2026-01-10,Churned,Emmanuel Makori,Nairobi East
+438,Mwanzia Langat,Kibera,6,2026-03-16,Churned,Emmanuel Makori,Nairobi East
+439,Caleb Ekal,Kawangware,10,2026-01-28,High Value,Caroline Wangila,Nairobi East
+440,Milkah Kipkemboi,Ruai,15,2026-05-20,Churned,Idris Cherotich,Kiambu
+441,Dr Martha Siele,Mathare,5,2026-04-30,Churned,Christine Ndirangu,Nairobi West
+442,Tabitha Kirimi,Kawangware,4,2026-07-07,High Value,Benson Mohamed,Kiambu
+443,Dr Carolyne Mbuvi,Mathare,6,2026-03-28,High Value,Emmanuel Makori,Nairobi East
+444,Duke Kiiru,Ruai,6,2026-06-13,At Risk,Emmanuel Makori,Nairobi East
+445,Fridah Rono,Kibera,17,2026-04-13,High Value,Edith Wakio,Nairobi East
+446,Mrs Diana Kariuki,Mathare,6,2026-05-03,Churned,Emmanuel Makori,Nairobi East
+447,Rose Odera,Kawangware,1,2026-03-02,High Value,James Kigen,Kiambu
+448,Christine Abdi,Kibera,11,2026-07-05,High Value,Mercy Kamau,Kiambu
+449,Purity Musyimi,Kibera,9,2026-06-27,At Risk,Eng Ronald Mutuku,Kiambu
+450,Nickson Muteti,Kawangware,4,2026-02-10,High Value,Benson Mohamed,Kiambu
+451,Joseph Chepkemoi,Mathare,4,2026-03-17,At Risk,Benson Mohamed,Kiambu
+452,Eng Gilbert Atieno,Ruai,8,2026-05-03,Churned,Anna Otieno,Nairobi East
+453,Sandra Ojwang,Ruai,20,2026-06-29,High Value,Hon Lucy Simiyu,Nairobi East
+454,Eng Eliud Mwangi,Kibera,18,2026-02-25,At Risk,Prof Njenga Mwendwa,Nairobi East
+455,Eng Sheilla Njogu,Kibera,17,2026-06-30,High Value,Edith Wakio,Nairobi East
+456,Fr Moses Mutua,Mathare,19,2026-05-21,High Value,Kenneth Wanyonyi,Nairobi East
+457,Fr Makau Wafula,Ruai,19,2026-02-12,High Value,Kenneth Wanyonyi,Nairobi East
+458,Tyson Minayo,Ruai,4,2026-07-03,At Risk,Benson Mohamed,Kiambu
+459,Oduor Mugendi,Ruai,3,2026-04-25,Churned,Harrison Kuria,Nairobi East
+460,Onyango Eregae,Kibera,5,2026-04-27,High Value,Christine Ndirangu,Nairobi West
+461,Prof Ngugi Abdi,Ruai,18,2026-03-20,High Value,Prof Njenga Mwendwa,Nairobi East
+462,Faith Mwenda,Kibera,9,2026-07-10,At Risk,Eng Ronald Mutuku,Kiambu
+463,Sis Elosy Okeyo,Kibera,2,2026-06-29,High Value,Caroline Kanini,Nairobi East
+464,Tony Wambua,Kawangware,3,2026-05-01,Churned,Harrison Kuria,Nairobi East
+465,Eng Charles Situma,Ruai,14,2026-02-04,High Value,Ms Judith Thuku,Nairobi East
+466,Sandra Ali,Ruai,12,2026-04-08,Churned,Rev Kyalo Khisa,Kiambu
+467,Winny Githaiga,Mathare,13,2026-06-19,High Value,Odhiambo Juma,Kiambu
+468,Irene Ngugi,Mathare,12,2026-05-18,High Value,Rev Kyalo Khisa,Kiambu
+469,Eng Brenda Ochieng,Kawangware,8,2026-07-13,At Risk,Anna Otieno,Nairobi East
+470,Mary Murangiri,Ruai,15,2026-05-20,At Risk,Idris Cherotich,Kiambu
+471,Rev Tonny Abdi,Kawangware,8,2026-03-30,High Value,Anna Otieno,Nairobi East
+472,Dianah Mungai,Kibera,7,2026-07-05,Churned,Julius Mutai,Nairobi East
+473,Eng Okoth Chepkirui,Mathare,14,2026-01-05,At Risk,Ms Judith Thuku,Nairobi East
+474,John Ochieng,Kibera,3,2026-01-09,High Value,Harrison Kuria,Nairobi East
+475,Caroline Wambui,Mathare,8,2026-04-13,At Risk,Anna Otieno,Nairobi East
+476,Ismail Rono,Mathare,18,2026-07-18,High Value,Prof Njenga Mwendwa,Nairobi East
+477,Hon Kevin Juma,Kawangware,17,2026-03-01,Churned,Edith Wakio,Nairobi East
+478,Alice Rop,Mathare,19,2026-06-22,High Value,Kenneth Wanyonyi,Nairobi East
+479,Peter Mwanza,Mathare,10,2026-06-19,Churned,Caroline Wangila,Nairobi East
+480,Stanley Otieno,Mathare,14,2026-01-16,High Value,Ms Judith Thuku,Nairobi East
+481,Henry Kipkosgei,Ruai,14,2026-01-13,High Value,Ms Judith Thuku,Nairobi East
+482,Fatuma Ngeno,Mathare,17,2026-04-17,High Value,Edith Wakio,Nairobi East
+483,Charity Akinyi,Ruai,10,2026-07-13,High Value,Caroline Wangila,Nairobi East
+484,David Menza,Ruai,8,2026-03-18,At Risk,Anna Otieno,Nairobi East
+485,Jepchirchir Kuria,Mathare,2,2026-04-17,High Value,Caroline Kanini,Nairobi East
+486,Bishop Timothy Waweru,Kibera,13,2026-02-22,High Value,Odhiambo Juma,Kiambu
+487,Joseph Chege,Mathare,15,2026-01-24,At Risk,Idris Cherotich,Kiambu
+488,Prof Rael Musyoka,Kibera,2,2026-06-22,High Value,Caroline Kanini,Nairobi East
+489,Rose Kathambi,Mathare,3,2026-07-14,High Value,Harrison Kuria,Nairobi East
+490,James Njagi,Kibera,16,2026-03-27,High Value,Winfred Mwangi,Nairobi West
+491,Rev Daniel Awuor,Ruai,7,2026-07-09,Churned,Julius Mutai,Nairobi East
+492,Dr Sandra Abdirahman,Ruai,8,2026-06-30,At Risk,Anna Otieno,Nairobi East
+493,Antony Kariuki,Ruai,8,2026-07-18,High Value,Anna Otieno,Nairobi East
+494,Faith Hamisi,Kawangware,15,2026-04-02,High Value,Idris Cherotich,Kiambu
+495,Joseph Achieng,Kibera,12,2026-05-08,High Value,Rev Kyalo Khisa,Kiambu
+496,Prof Idris Karanja,Kawangware,16,2026-03-23,At Risk,Winfred Mwangi,Nairobi West
+497,Maureen Kiptui,Mathare,11,2026-05-25,High Value,Mercy Kamau,Kiambu
+498,Ochieng Mwangi,Ruai,1,2026-05-30,High Value,James Kigen,Kiambu
+499,Dennis Musyoka,Ruai,10,2026-03-26,High Value,Caroline Wangila,Nairobi East
+500,Mr Lucas Langat,Kawangware,19,2026-05-08,At Risk,Kenneth Wanyonyi,Nairobi East
+501,Deborah Munene,Ruai,9,2026-05-06,At Risk,Eng Ronald Mutuku,Kiambu
+502,Pastor Jeniffer Chege,Mathare,15,2026-04-01,High Value,Idris Cherotich,Kiambu
+503,Pauline Kipkorir,Kibera,18,2026-05-19,High Value,Prof Njenga Mwendwa,Nairobi East
+504,Bishop Francis Ochieng,Kibera,17,2026-01-20,High Value,Edith Wakio,Nairobi East
+505,Ms Fatuma Musumba,Kibera,1,2026-06-11,High Value,James Kigen,Kiambu
+506,Halima Wangui,Kawangware,5,2026-05-10,High Value,Christine Ndirangu,Nairobi West
+507,Jackline Koech,Ruai,2,2026-06-20,At Risk,Caroline Kanini,Nairobi East
+508,Kyalo Auma,Ruai,16,2026-05-17,High Value,Winfred Mwangi,Nairobi West
+509,Jackson Mutai,Kawangware,1,2026-07-04,High Value,James Kigen,Kiambu
+510,Munene Awuor,Mathare,1,2026-06-28,High Value,James Kigen,Kiambu
+511,Prof Veronica Ngure,Mathare,4,2026-05-15,Churned,Benson Mohamed,Kiambu
+512,Mercy Mutiso,Kawangware,7,2026-03-06,At Risk,Julius Mutai,Nairobi East
+513,Sis Mercyline Were,Mathare,13,2026-04-14,High Value,Odhiambo Juma,Kiambu
+514,Elizabeth Kipchirchir,Kibera,8,2026-01-21,High Value,Anna Otieno,Nairobi East
+515,Fr Joseph Maina,Ruai,3,2026-04-07,High Value,Harrison Kuria,Nairobi East
+516,Rev Ali Akello,Kibera,2,2026-06-29,At Risk,Caroline Kanini,Nairobi East
+517,Sylvia Were,Kibera,16,2026-06-15,At Risk,Winfred Mwangi,Nairobi West
+518,Hon Agnes Ochieng,Ruai,17,2026-02-28,Churned,Edith Wakio,Nairobi East
+519,Emily Kiprotich,Kibera,9,2026-01-20,High Value,Eng Ronald Mutuku,Kiambu
+520,Charles Eyanae,Mathare,6,2026-03-22,Churned,Emmanuel Makori,Nairobi East
+521,Regina Awino,Kibera,19,2026-07-02,High Value,Kenneth Wanyonyi,Nairobi East
+522,Sis Esther Kemei,Ruai,10,2026-03-03,High Value,Caroline Wangila,Nairobi East
+523,Samwel Jefwa,Kibera,18,2026-07-13,High Value,Prof Njenga Mwendwa,Nairobi East
+524,Kerubo Sidi,Kibera,17,2026-03-30,At Risk,Edith Wakio,Nairobi East
+525,Esther Mulongo,Ruai,14,2026-01-20,High Value,Ms Judith Thuku,Nairobi East
+526,Ibrahim Chepkurui,Ruai,11,2026-03-11,High Value,Mercy Kamau,Kiambu
+527,Anna Chenangat,Mathare,8,2026-04-07,High Value,Anna Otieno,Nairobi East
+528,Hon Violet Kipngetich,Kawangware,19,2026-01-22,At Risk,Kenneth Wanyonyi,Nairobi East
+529,Chebet Kangogo,Mathare,8,2026-01-22,At Risk,Anna Otieno,Nairobi East
+530,Jonathan Thuo,Ruai,13,2026-06-12,At Risk,Odhiambo Juma,Kiambu
+531,Risper Mugo,Kawangware,11,2026-01-24,High Value,Mercy Kamau,Kiambu
+532,Brigid Limo,Mathare,15,2026-03-11,High Value,Idris Cherotich,Kiambu
+533,Beth Mohamed,Ruai,3,2026-04-25,High Value,Harrison Kuria,Nairobi East
+534,Titus Ng'ang'a,Kibera,4,2026-04-01,High Value,Benson Mohamed,Kiambu
+535,Daniel Nyangau,Kibera,20,2026-03-25,High Value,Hon Lucy Simiyu,Nairobi East
+536,Eunice Maghanga,Mathare,10,2026-07-19,High Value,Caroline Wangila,Nairobi East
+537,Antony Akoth,Mathare,19,2026-06-25,High Value,Kenneth Wanyonyi,Nairobi East
+538,Ms Esther Karanja,Mathare,5,2026-03-10,High Value,Christine Ndirangu,Nairobi West
+539,Vivian Too,Kawangware,3,2026-03-12,High Value,Harrison Kuria,Nairobi East
+540,Dr Karen Jepchumba,Mathare,16,2026-04-03,At Risk,Winfred Mwangi,Nairobi West
+541,Josphat Jebet,Kibera,16,2026-02-20,High Value,Winfred Mwangi,Nairobi West
+542,Gladys Moseti,Ruai,5,2026-04-12,High Value,Christine Ndirangu,Nairobi West
+543,Sandra Ngetich,Mathare,11,2026-04-21,High Value,Mercy Kamau,Kiambu
+544,Jane Wangui,Ruai,10,2026-06-27,High Value,Caroline Wangila,Nairobi East
+545,Victor Duba,Kawangware,11,2026-04-12,High Value,Mercy Kamau,Kiambu
+546,Rotich Mwihaki,Kawangware,16,2026-07-20,Churned,Winfred Mwangi,Nairobi West
+547,Ruth Soi,Kibera,13,2026-04-11,High Value,Odhiambo Juma,Kiambu
+548,Esther Omar,Kibera,19,2026-05-20,High Value,Kenneth Wanyonyi,Nairobi East
+549,David Mwita,Kawangware,15,2026-02-23,Churned,Idris Cherotich,Kiambu
+550,Langat Atieno,Mathare,3,2026-04-15,At Risk,Harrison Kuria,Nairobi East
+551,Nelson Wangare,Ruai,10,2026-06-18,High Value,Caroline Wangila,Nairobi East
+552,Mrs Julia Mohamed,Ruai,13,2026-06-03,High Value,Odhiambo Juma,Kiambu
+553,Hafsa Kanana,Kibera,18,2026-06-27,High Value,Prof Njenga Mwendwa,Nairobi East
+554,Teresia Kitsao,Kibera,12,2026-05-18,At Risk,Rev Kyalo Khisa,Kiambu
+555,Mrs Florence Mutheu,Kawangware,4,2026-06-18,At Risk,Benson Mohamed,Kiambu
+556,Judy Ibrahim,Ruai,6,2026-01-12,At Risk,Emmanuel Makori,Nairobi East
+557,Ivy Bakari,Kibera,11,2026-04-21,Churned,Mercy Kamau,Kiambu
+558,Vivian Omollo,Mathare,4,2026-05-11,High Value,Benson Mohamed,Kiambu
+559,Gladys Njenga,Mathare,15,2026-04-29,High Value,Idris Cherotich,Kiambu
+560,Rose Wambui,Kawangware,12,2026-05-04,Churned,Rev Kyalo Khisa,Kiambu
+561,Rev Barasa Amondi,Mathare,14,2026-01-22,Churned,Ms Judith Thuku,Nairobi East
+562,Dr Rehema Kyalo,Ruai,12,2026-04-27,High Value,Rev Kyalo Khisa,Kiambu
+563,Susan Ng'ang'a,Kawangware,12,2026-04-23,High Value,Rev Kyalo Khisa,Kiambu
+564,Vivian Abdi,Kibera,3,2026-07-01,High Value,Harrison Kuria,Nairobi East
+565,Joyce Mbugua,Mathare,11,2026-06-23,At Risk,Mercy Kamau,Kiambu
+566,Julius Towett,Ruai,17,2026-02-10,High Value,Edith Wakio,Nairobi East
+567,Jelagat Samwel,Mathare,15,2026-04-14,High Value,Idris Cherotich,Kiambu
+568,Otieno Wangila,Kibera,6,2026-04-21,At Risk,Emmanuel Makori,Nairobi East
+569,Dalmas Ng'ang'a,Ruai,20,2026-04-26,Churned,Hon Lucy Simiyu,Nairobi East
+570,Florence Ali,Kawangware,13,2026-02-24,High Value,Odhiambo Juma,Kiambu
+571,Sis Lydia Mutua,Kawangware,3,2026-05-18,High Value,Harrison Kuria,Nairobi East
+572,Isaac Odhiambo,Ruai,11,2026-01-30,High Value,Mercy Kamau,Kiambu
+573,Gilbert Jerono,Ruai,17,2026-03-22,Churned,Edith Wakio,Nairobi East
+574,Richard Kimathi,Kawangware,20,2026-01-30,High Value,Hon Lucy Simiyu,Nairobi East
+575,Dr Fredrick Ongeri,Kibera,15,2026-06-22,At Risk,Idris Cherotich,Kiambu
+576,Ali Oduor,Kibera,5,2026-03-03,High Value,Christine Ndirangu,Nairobi West
+577,Naomi Odongo,Ruai,6,2026-02-06,High Value,Emmanuel Makori,Nairobi East
+578,Diana Wairimu,Ruai,14,2026-05-28,High Value,Ms Judith Thuku,Nairobi East
+579,Sis Vivian Kipngetich,Mathare,6,2026-05-18,High Value,Emmanuel Makori,Nairobi East
+580,Dr Samuel Kamau,Mathare,18,2026-03-15,High Value,Prof Njenga Mwendwa,Nairobi East
+581,Hon Tabitha Wanyonyi,Kawangware,11,2026-06-08,At Risk,Mercy Kamau,Kiambu
+582,Lucy Mugo,Ruai,1,2026-02-19,High Value,James Kigen,Kiambu
+583,Joseph Mwangi,Ruai,14,2026-04-17,At Risk,Ms Judith Thuku,Nairobi East
+584,Collins Mungai,Kawangware,6,2026-01-08,High Value,Emmanuel Makori,Nairobi East
+585,Stephen Mutindi,Mathare,2,2026-05-18,High Value,Caroline Kanini,Nairobi East
+586,Jackline Owuor,Kibera,15,2026-07-17,High Value,Idris Cherotich,Kiambu
+587,Sarah Kerubo,Kawangware,19,2026-07-18,High Value,Kenneth Wanyonyi,Nairobi East
+588,Hon Wambui Murithi,Mathare,18,2026-01-11,At Risk,Prof Njenga Mwendwa,Nairobi East
+589,Bonface Nyawira,Kawangware,14,2026-06-17,High Value,Ms Judith Thuku,Nairobi East
+590,Joan Otieno,Ruai,2,2026-03-31,High Value,Caroline Kanini,Nairobi East
+591,Ms Morine Ndegwa,Kawangware,4,2026-03-02,At Risk,Benson Mohamed,Kiambu
+592,Mr Gilbert Simiyu,Mathare,20,2026-02-12,At Risk,Hon Lucy Simiyu,Nairobi East
+593,Kipkoech Hamisi,Kawangware,7,2026-01-16,At Risk,Julius Mutai,Nairobi East
+594,Victor Odhiambo,Kawangware,18,2026-05-18,High Value,Prof Njenga Mwendwa,Nairobi East
+595,Ibrahim Muema,Kibera,10,2026-03-10,High Value,Caroline Wangila,Nairobi East
+596,Njoki Mwendwa,Kawangware,5,2026-04-16,Churned,Christine Ndirangu,Nairobi West
+597,Prof Joseph Krop,Mathare,5,2026-02-03,At Risk,Christine Ndirangu,Nairobi West
+598,Ruth Irungu,Ruai,11,2026-07-14,At Risk,Mercy Kamau,Kiambu
+599,Dr Irene Achieng,Ruai,5,2026-03-10,High Value,Christine Ndirangu,Nairobi West
+600,Njoki Jepkogei,Ruai,13,2026-06-12,High Value,Odhiambo Juma,Kiambu
+601,Mr Silas Ngetich,Ruai,17,2026-06-27,At Risk,Edith Wakio,Nairobi East
+602,Evans Nasimiyu,Ruai,16,2026-01-01,High Value,Winfred Mwangi,Nairobi West
+603,Felix Imali,Mathare,12,2026-05-17,Churned,Rev Kyalo Khisa,Kiambu
+604,Hezron Owino,Kawangware,14,2026-05-07,At Risk,Ms Judith Thuku,Nairobi East
+605,Prof Kemunto Wafula,Ruai,10,2026-05-28,High Value,Caroline Wangila,Nairobi East
+606,Lilian Ibrahim,Kibera,11,2026-07-15,Churned,Mercy Kamau,Kiambu
+607,Celestine Mokaya,Kibera,4,2026-04-28,At Risk,Benson Mohamed,Kiambu
+608,Leonard Karanja,Mathare,6,2026-01-01,High Value,Emmanuel Makori,Nairobi East
+609,Sis Elosy Kihara,Kawangware,5,2026-03-19,Churned,Christine Ndirangu,Nairobi West
+610,Joyce Noor,Kawangware,3,2026-03-06,At Risk,Harrison Kuria,Nairobi East
+611,Joshua Ondari,Mathare,6,2026-06-10,High Value,Emmanuel Makori,Nairobi East
+612,Rev Ryan Wario,Kibera,14,2026-06-30,At Risk,Ms Judith Thuku,Nairobi East
+613,Faith Bulle,Mathare,7,2026-02-03,High Value,Julius Mutai,Nairobi East
+614,Beatrice Njeru,Kawangware,17,2026-01-03,At Risk,Edith Wakio,Nairobi East
+615,Rael Ouma,Ruai,4,2026-04-19,Churned,Benson Mohamed,Kiambu
+616,Bishop Francis Mugambi,Kibera,3,2026-01-23,High Value,Harrison Kuria,Nairobi East
+617,Elizabeth Mukami,Ruai,11,2026-03-18,High Value,Mercy Kamau,Kiambu
+618,Kevin Odhiambo,Kibera,5,2026-06-23,At Risk,Christine Ndirangu,Nairobi West
+619,Victor Adan,Mathare,17,2026-06-06,High Value,Edith Wakio,Nairobi East
+620,Irene Ngari,Mathare,15,2026-02-24,High Value,Idris Cherotich,Kiambu
+621,Juliet Abdi,Kibera,14,2026-04-24,At Risk,Ms Judith Thuku,Nairobi East
+622,Nehemiah Wanjiku,Ruai,4,2026-02-01,High Value,Benson Mohamed,Kiambu
+623,Wanyama Nyaguthii,Mathare,12,2026-03-22,Churned,Rev Kyalo Khisa,Kiambu
+624,Valentine Wangeci,Kawangware,9,2026-03-05,At Risk,Eng Ronald Mutuku,Kiambu
+625,Susan Wambugu,Mathare,1,2026-06-18,At Risk,James Kigen,Kiambu
+626,Dr Lawrence Adan,Kawangware,17,2026-02-18,At Risk,Edith Wakio,Nairobi East
+627,Kioko Mutanu,Ruai,2,2026-03-03,At Risk,Caroline Kanini,Nairobi East
+628,Alice Nzuki,Kibera,4,2026-06-13,High Value,Benson Mohamed,Kiambu
+629,Philomena Ngugi,Kawangware,17,2026-01-04,Churned,Edith Wakio,Nairobi East
+630,Mohamed Oyugi,Kawangware,5,2026-05-26,High Value,Christine Ndirangu,Nairobi West
+631,Hon Kipruto Otieno,Kibera,18,2026-07-15,At Risk,Prof Njenga Mwendwa,Nairobi East
+632,Kyalo Mawia,Mathare,1,2026-01-04,High Value,James Kigen,Kiambu
+633,Prof Vivian Mwita,Kawangware,2,2026-04-12,Churned,Caroline Kanini,Nairobi East
+634,Samson Nzai,Kibera,17,2026-04-19,At Risk,Edith Wakio,Nairobi East
+635,Bishop Richard Wafula,Kibera,18,2026-02-09,High Value,Prof Njenga Mwendwa,Nairobi East
+636,Jackline Bosire,Kawangware,10,2026-02-22,High Value,Caroline Wangila,Nairobi East
+637,Michael Akinyi,Kibera,13,2026-07-15,High Value,Odhiambo Juma,Kiambu
+638,Collins Koech,Kibera,10,2026-07-06,At Risk,Caroline Wangila,Nairobi East
+639,Albert Njeri,Ruai,8,2026-04-22,High Value,Anna Otieno,Nairobi East
+640,Pastor Austine Kyalo,Mathare,20,2026-03-21,At Risk,Hon Lucy Simiyu,Nairobi East
+641,Naomi Kamau,Mathare,4,2026-02-05,High Value,Benson Mohamed,Kiambu
+642,Hellen Lewa,Kawangware,16,2026-05-14,Churned,Winfred Mwangi,Nairobi West
+643,Ann Adan,Kibera,6,2026-07-11,High Value,Emmanuel Makori,Nairobi East
+644,Hon Okello Ibrahim,Kibera,1,2026-04-20,High Value,James Kigen,Kiambu
+645,Titus Kibet,Kibera,9,2026-05-28,At Risk,Eng Ronald Mutuku,Kiambu
+646,Eng Faith Onyango,Ruai,16,2026-04-03,High Value,Winfred Mwangi,Nairobi West
+647,Jane Mutwiri,Kibera,19,2026-02-10,High Value,Kenneth Wanyonyi,Nairobi East
+648,Oscar Wesonga,Kibera,19,2026-01-30,At Risk,Kenneth Wanyonyi,Nairobi East
+649,Kenedy Koech,Kibera,2,2026-01-04,Churned,Caroline Kanini,Nairobi East
+650,Victor Ratemo,Kibera,16,2026-02-08,High Value,Winfred Mwangi,Nairobi West
+651,Stephen Kathure,Ruai,18,2026-07-02,At Risk,Prof Njenga Mwendwa,Nairobi East
+652,Felix Wasike,Kawangware,8,2026-04-17,High Value,Anna Otieno,Nairobi East
+653,Albert Mukiri,Kibera,3,2026-01-31,High Value,Harrison Kuria,Nairobi East
+654,Prof Job Too,Ruai,6,2026-05-13,High Value,Emmanuel Makori,Nairobi East
+655,Mwanzia Ochieng,Kawangware,3,2026-03-14,Churned,Harrison Kuria,Nairobi East
+656,Geoffrey Cherotich,Mathare,3,2026-01-03,High Value,Harrison Kuria,Nairobi East
+657,James Rashid,Mathare,10,2026-03-19,High Value,Caroline Wangila,Nairobi East
+658,Emmanuel Kimathi,Mathare,15,2026-05-07,High Value,Idris Cherotich,Kiambu
+659,Jackline Okumu,Mathare,5,2026-04-15,High Value,Christine Ndirangu,Nairobi West
+660,Juliet Ngari,Kawangware,18,2026-06-27,High Value,Prof Njenga Mwendwa,Nairobi East
+661,David Kosgei,Kibera,1,2026-04-07,At Risk,James Kigen,Kiambu
+662,Mr Ian Makokha,Ruai,7,2026-03-02,High Value,Julius Mutai,Nairobi East
+663,Dominic Sheikh,Kibera,2,2026-02-06,Churned,Caroline Kanini,Nairobi East
+664,Alvin Waithaka,Kawangware,2,2026-05-14,Churned,Caroline Kanini,Nairobi East
+665,Prof Aisha Oketch,Kibera,15,2026-01-22,Churned,Idris Cherotich,Kiambu
+666,Brian Rono,Kibera,17,2026-04-11,High Value,Edith Wakio,Nairobi East
+667,Peter Gachanja,Kawangware,14,2026-02-03,At Risk,Ms Judith Thuku,Nairobi East
+668,Edinah Kiprono,Kawangware,9,2026-04-11,Churned,Eng Ronald Mutuku,Kiambu
+669,Irene Muthoka,Mathare,15,2026-01-20,High Value,Idris Cherotich,Kiambu
+670,Pastor Felix Jepkirui,Ruai,19,2026-01-28,High Value,Kenneth Wanyonyi,Nairobi East
+671,Munene Oyoo,Kawangware,15,2026-01-31,High Value,Idris Cherotich,Kiambu
+672,Ms Josphine Nasimiyu,Kibera,7,2026-04-29,High Value,Julius Mutai,Nairobi East
+673,Daniel Murunga,Kibera,3,2026-06-25,High Value,Harrison Kuria,Nairobi East
+674,Grace Kiplangat,Kibera,7,2026-03-25,At Risk,Julius Mutai,Nairobi East
+675,Samuel Okongo,Kibera,8,2026-04-12,Churned,Anna Otieno,Nairobi East
+676,Mr Issa Ngaruiya,Ruai,10,2026-02-14,High Value,Caroline Wangila,Nairobi East
+677,Boniface Kuria,Kibera,15,2026-05-21,High Value,Idris Cherotich,Kiambu
+678,Joshua Hussein,Kibera,15,2026-02-05,High Value,Idris Cherotich,Kiambu
+679,Mwangi Wanjala,Mathare,2,2026-02-26,At Risk,Caroline Kanini,Nairobi East
+680,Wangari Mohamed,Kibera,13,2026-06-11,High Value,Odhiambo Juma,Kiambu
+681,Julius Odera,Kibera,19,2026-01-20,High Value,Kenneth Wanyonyi,Nairobi East
+682,Nancy Maina,Kibera,7,2026-04-24,Churned,Julius Mutai,Nairobi East
+683,Joseph Sang,Mathare,11,2026-04-29,High Value,Mercy Kamau,Kiambu
+684,Humphrey Abdullahi,Ruai,19,2026-07-05,High Value,Kenneth Wanyonyi,Nairobi East
+685,Naomi Adan,Kawangware,1,2026-04-20,High Value,James Kigen,Kiambu
+686,Teresa Hamisi,Ruai,7,2026-03-12,Churned,Julius Mutai,Nairobi East
+687,Sheila Wairimu,Mathare,5,2026-06-08,High Value,Christine Ndirangu,Nairobi West
+688,Rev Henry Nzomo,Kibera,10,2026-05-21,High Value,Caroline Wangila,Nairobi East
+689,Rev Moses Muthuri,Mathare,3,2026-02-05,High Value,Harrison Kuria,Nairobi East
+690,Omondi Kirui,Ruai,17,2026-05-20,High Value,Edith Wakio,Nairobi East
+691,Faith Daud,Kawangware,12,2026-07-20,High Value,Rev Kyalo Khisa,Kiambu
+692,Okumu Ondieki,Mathare,19,2026-04-10,High Value,Kenneth Wanyonyi,Nairobi East
+693,Sis Pauline Chai,Kawangware,1,2026-02-26,High Value,James Kigen,Kiambu
+694,Jeremiah Salat,Kawangware,2,2026-05-01,At Risk,Caroline Kanini,Nairobi East
+695,Rev Irene Ibrahim,Mathare,19,2026-02-10,Churned,Kenneth Wanyonyi,Nairobi East
+696,Teresa Mungai,Mathare,8,2026-07-08,High Value,Anna Otieno,Nairobi East
+697,Prof Simon Nderitu,Mathare,19,2026-04-10,At Risk,Kenneth Wanyonyi,Nairobi East
+698,Fr Tobias Mugambi,Kibera,6,2026-03-23,High Value,Emmanuel Makori,Nairobi East
+699,Sis Emily Chege,Mathare,12,2026-05-25,Churned,Rev Kyalo Khisa,Kiambu
+700,Lucy Mumbi,Kibera,16,2026-02-14,High Value,Winfred Mwangi,Nairobi West
+701,Mutisya Ali,Kibera,3,2026-06-04,High Value,Harrison Kuria,Nairobi East
+702,Elisha Odhiambo,Mathare,17,2026-03-26,High Value,Edith Wakio,Nairobi East
+703,Mrs Selina Akinyi,Kibera,5,2026-02-15,High Value,Christine Ndirangu,Nairobi West
+704,Bishop Paul Muthoni,Kibera,1,2026-06-30,High Value,James Kigen,Kiambu
+705,Prof Annastacia Otieno,Ruai,17,2026-01-19,Churned,Edith Wakio,Nairobi East
+706,Cherotich Onyango,Mathare,19,2026-03-19,High Value,Kenneth Wanyonyi,Nairobi East
+707,Fr Tobias Muthui,Ruai,6,2026-04-22,At Risk,Emmanuel Makori,Nairobi East
+708,Emmanuel Tuwei,Kawangware,11,2026-05-24,High Value,Mercy Kamau,Kiambu
+709,Patrick Wambua,Kawangware,8,2026-02-14,At Risk,Anna Otieno,Nairobi East
+710,Bonface Nyongesa,Ruai,10,2026-07-06,High Value,Caroline Wangila,Nairobi East
+711,Diana Onsongo,Mathare,19,2026-06-04,High Value,Kenneth Wanyonyi,Nairobi East
+712,David Jelagat,Kawangware,19,2026-05-08,High Value,Kenneth Wanyonyi,Nairobi East
+713,Job Anyango,Kibera,3,2026-03-23,High Value,Harrison Kuria,Nairobi East
+714,Cynthia Mwende,Mathare,11,2026-03-09,High Value,Mercy Kamau,Kiambu
+715,Eugine Kigen,Kibera,3,2026-01-28,High Value,Harrison Kuria,Nairobi East
+716,Ann Mbaabu,Ruai,13,2026-04-18,High Value,Odhiambo Juma,Kiambu
+717,Dancan Koech,Ruai,16,2026-03-31,Churned,Winfred Mwangi,Nairobi West
+718,Jackline Mwendwa,Mathare,4,2026-05-28,At Risk,Benson Mohamed,Kiambu
+719,Prof Shadrack Muhumed,Kibera,6,2026-01-09,High Value,Emmanuel Makori,Nairobi East
+720,Kennedy Wangila,Kawangware,11,2026-01-27,High Value,Mercy Kamau,Kiambu
+721,Kirui Mwita,Kibera,6,2026-02-11,Churned,Emmanuel Makori,Nairobi East
+722,Odhiambo Kathambi,Kibera,11,2026-06-07,High Value,Mercy Kamau,Kiambu
+723,Dr Elizabeth Mutisya,Ruai,14,2026-02-12,Churned,Ms Judith Thuku,Nairobi East
+724,Edna Momanyi,Mathare,6,2026-03-26,High Value,Emmanuel Makori,Nairobi East
+725,Musau Chepngetich,Kawangware,14,2026-07-04,At Risk,Ms Judith Thuku,Nairobi East
+726,Dr Muthui Farah,Ruai,10,2026-01-25,High Value,Caroline Wangila,Nairobi East
+727,Mr Hassan Jerono,Kibera,19,2026-05-06,High Value,Kenneth Wanyonyi,Nairobi East
+728,Mercy Atieno,Ruai,12,2026-01-23,High Value,Rev Kyalo Khisa,Kiambu
+729,Sheila Korir,Kawangware,7,2026-02-22,High Value,Julius Mutai,Nairobi East
+730,Elvis Wanga,Ruai,3,2026-01-30,High Value,Harrison Kuria,Nairobi East
+731,Solomon Otieno,Kibera,16,2026-06-19,High Value,Winfred Mwangi,Nairobi West
+732,Mark Otieno,Kawangware,18,2026-04-05,High Value,Prof Njenga Mwendwa,Nairobi East
+733,Kioko Kimathi,Ruai,6,2026-03-09,High Value,Emmanuel Makori,Nairobi East
+734,Mary Mugure,Kibera,9,2026-03-10,High Value,Eng Ronald Mutuku,Kiambu
+735,Fredrick Muthengi,Kibera,5,2026-06-20,At Risk,Christine Ndirangu,Nairobi West
+736,Sharon Kamau,Mathare,12,2026-04-16,At Risk,Rev Kyalo Khisa,Kiambu
+737,Nancy Joseph,Ruai,18,2026-04-10,High Value,Prof Njenga Mwendwa,Nairobi East
+738,Aisha Simiyu,Mathare,18,2026-05-02,At Risk,Prof Njenga Mwendwa,Nairobi East
+739,Ms Cynthia Mburu,Mathare,16,2026-04-12,High Value,Winfred Mwangi,Nairobi West
+740,Kevin Kipngeno,Mathare,4,2026-04-25,Churned,Benson Mohamed,Kiambu
+741,Josphine Ngina,Ruai,7,2026-02-02,At Risk,Julius Mutai,Nairobi East
+742,Mugendi Makori,Mathare,3,2026-04-22,Churned,Harrison Kuria,Nairobi East
+743,Mercy Kiptoo,Kibera,20,2026-07-06,High Value,Hon Lucy Simiyu,Nairobi East
+744,Ochieng Waithira,Kawangware,13,2026-05-22,High Value,Odhiambo Juma,Kiambu
+745,Ibrahim John,Ruai,17,2026-01-04,High Value,Edith Wakio,Nairobi East
+746,Hon Nafula Adow,Kibera,4,2026-02-07,High Value,Benson Mohamed,Kiambu
+747,Jeniffer Kimaru,Kawangware,4,2026-01-26,High Value,Benson Mohamed,Kiambu
+748,Caroline Muya,Ruai,14,2026-06-17,High Value,Ms Judith Thuku,Nairobi East
+749,Ochieng Mwangi,Ruai,2,2026-04-14,High Value,Caroline Kanini,Nairobi East
+750,Josphine Barasa,Kibera,2,2026-03-26,High Value,Caroline Kanini,Nairobi East
+751,Dominic Mohamed,Kawangware,16,2026-04-06,Churned,Winfred Mwangi,Nairobi West
+752,Rev John Muthoni,Mathare,10,2026-05-06,High Value,Caroline Wangila,Nairobi East
+753,Patricia Naliaka,Kawangware,5,2026-07-10,High Value,Christine Ndirangu,Nairobi West
+754,Ms Purity Kipchumba,Kibera,9,2026-06-04,At Risk,Eng Ronald Mutuku,Kiambu
+755,Kipkorir Waweru,Kawangware,7,2026-04-15,High Value,Julius Mutai,Nairobi East
+756,Collins Wangeci,Kawangware,2,2026-02-10,High Value,Caroline Kanini,Nairobi East
+757,Beth Mbithi,Kibera,17,2026-07-19,High Value,Edith Wakio,Nairobi East
+758,Florence Vaati,Mathare,6,2026-02-21,High Value,Emmanuel Makori,Nairobi East
+759,Sharon Adan,Kawangware,2,2026-04-03,High Value,Caroline Kanini,Nairobi East
+760,Rose Muthoka,Kibera,12,2026-05-10,At Risk,Rev Kyalo Khisa,Kiambu
+761,Robert Munyoki,Ruai,1,2026-05-06,High Value,James Kigen,Kiambu
+762,Salome Ireri,Kawangware,6,2026-05-02,Churned,Emmanuel Makori,Nairobi East
+763,Philip Musyoka,Kawangware,12,2026-03-08,High Value,Rev Kyalo Khisa,Kiambu
+764,Rev Ruth Karimi,Mathare,1,2026-02-11,High Value,James Kigen,Kiambu
+765,Ms Edith Koech,Kawangware,8,2026-06-23,At Risk,Anna Otieno,Nairobi East
+766,Rosemary Ochieng,Ruai,14,2026-07-19,High Value,Ms Judith Thuku,Nairobi East
+767,Catherine Ogola,Mathare,5,2026-06-03,At Risk,Christine Ndirangu,Nairobi West
+768,Cecilia Karanja,Kawangware,9,2026-03-20,At Risk,Eng Ronald Mutuku,Kiambu
+769,Mercy Terer,Kawangware,14,2026-03-31,Churned,Ms Judith Thuku,Nairobi East
+770,Edwin Simiyu,Ruai,7,2026-06-23,High Value,Julius Mutai,Nairobi East
+771,Mercy Muriithi,Kawangware,19,2026-05-11,High Value,Kenneth Wanyonyi,Nairobi East
+772,Timothy Mburu,Kawangware,18,2026-06-05,At Risk,Prof Njenga Mwendwa,Nairobi East
+773,Mercy Muchiri,Kawangware,4,2026-03-28,High Value,Benson Mohamed,Kiambu
+774,Gilbert Wangui,Kawangware,9,2026-07-02,High Value,Eng Ronald Mutuku,Kiambu
+775,Mrs Joyce Chege,Kibera,7,2026-07-15,High Value,Julius Mutai,Nairobi East
+776,Achieng Sheikh,Kibera,20,2026-03-23,High Value,Hon Lucy Simiyu,Nairobi East
+777,Linet Njoroge,Ruai,16,2026-03-08,Churned,Winfred Mwangi,Nairobi West
+778,Dr Elizabeth Ibrahim,Mathare,13,2026-05-30,At Risk,Odhiambo Juma,Kiambu
+779,Stephen Njoroge,Ruai,11,2026-02-26,At Risk,Mercy Kamau,Kiambu
+780,Alice Njenga,Mathare,12,2026-02-13,High Value,Rev Kyalo Khisa,Kiambu
+781,Diana Ambani,Mathare,10,2026-02-02,High Value,Caroline Wangila,Nairobi East
+782,Nelson Aden,Mathare,11,2026-02-26,At Risk,Mercy Kamau,Kiambu
+783,Lydia Abdi,Kawangware,10,2026-03-26,High Value,Caroline Wangila,Nairobi East
+784,Jepchumba Langat,Kibera,19,2026-01-31,High Value,Kenneth Wanyonyi,Nairobi East
+785,Joshua Muindi,Ruai,19,2026-06-08,High Value,Kenneth Wanyonyi,Nairobi East
+786,Collins Wawira,Kawangware,7,2026-06-24,High Value,Julius Mutai,Nairobi East
+787,Eng Simon Munyao,Mathare,14,2026-02-08,High Value,Ms Judith Thuku,Nairobi East
+788,Emmanuel Karanja,Mathare,11,2026-05-26,High Value,Mercy Kamau,Kiambu
+789,Hon Joyce Gathoni,Ruai,11,2026-02-16,Churned,Mercy Kamau,Kiambu
+790,Justin Baraka,Kibera,11,2026-02-15,At Risk,Mercy Kamau,Kiambu
+791,Rev Lilian Salat,Mathare,1,2026-02-23,High Value,James Kigen,Kiambu
+792,Ms Anita Achieng,Mathare,16,2026-07-19,At Risk,Winfred Mwangi,Nairobi West
+793,Mohamed Dahir,Ruai,20,2026-04-20,High Value,Hon Lucy Simiyu,Nairobi East
+794,Jepchirchir Ndung'u,Mathare,16,2026-01-10,High Value,Winfred Mwangi,Nairobi West
+795,Paul Murugi,Mathare,12,2026-03-24,Churned,Rev Kyalo Khisa,Kiambu
+796,Dr Kiprop Kihara,Mathare,1,2026-06-10,At Risk,James Kigen,Kiambu
+797,Pastor Elizabeth Omar,Kawangware,12,2026-01-27,High Value,Rev Kyalo Khisa,Kiambu
+798,Rebecca Samuel,Kawangware,6,2026-01-12,High Value,Emmanuel Makori,Nairobi East
+799,Pastor Brian Kabui,Kawangware,15,2026-06-02,At Risk,Idris Cherotich,Kiambu
+800,Anthony Katana,Ruai,14,2026-02-04,Churned,Ms Judith Thuku,Nairobi East
+801,Pastor Andrew Muendo,Kibera,12,2026-02-12,At Risk,Rev Kyalo Khisa,Kiambu
+802,Sis Martha Boke,Kibera,8,2026-02-03,High Value,Anna Otieno,Nairobi East
+803,Mildred Abdalla,Kibera,19,2026-02-01,High Value,Kenneth Wanyonyi,Nairobi East
+804,Dr Fridah Mwangi,Kibera,13,2026-03-07,Churned,Odhiambo Juma,Kiambu
+805,Kibet Kiprotich,Kibera,20,2026-06-19,Churned,Hon Lucy Simiyu,Nairobi East
+806,Rev Gordon Muriithi,Ruai,2,2026-04-17,At Risk,Caroline Kanini,Nairobi East
+807,Sharon Kimani,Mathare,4,2026-05-02,High Value,Benson Mohamed,Kiambu
+808,Omondi Mueni,Kawangware,1,2026-06-19,High Value,James Kigen,Kiambu
+809,Victor Chelangat,Kibera,20,2026-02-05,At Risk,Hon Lucy Simiyu,Nairobi East
+810,Wilfred Nyabuto,Kibera,17,2026-01-31,At Risk,Edith Wakio,Nairobi East
+811,Stephen Adam,Kawangware,4,2026-06-05,High Value,Benson Mohamed,Kiambu
+812,James Mwende,Kawangware,17,2026-04-02,Churned,Edith Wakio,Nairobi East
+813,Sharon Mbiti,Ruai,6,2026-05-08,High Value,Emmanuel Makori,Nairobi East
+814,Beatrice Owino,Kibera,11,2026-01-04,High Value,Mercy Kamau,Kiambu
+815,Prof Omondi Wangari,Kibera,19,2026-02-08,At Risk,Kenneth Wanyonyi,Nairobi East
+816,Gladys Kiplimo,Ruai,4,2026-06-14,Churned,Benson Mohamed,Kiambu
+817,Ms Purity Kibe,Mathare,10,2026-01-13,High Value,Caroline Wangila,Nairobi East
+818,Mary Owino,Ruai,2,2026-04-03,Churned,Caroline Kanini,Nairobi East
+819,Everlyne Wanjiku,Kibera,4,2026-07-14,High Value,Benson Mohamed,Kiambu
+820,Kevin Njeri,Kawangware,5,2026-02-13,At Risk,Christine Ndirangu,Nairobi West
+821,Jackline Auma,Kawangware,15,2026-03-10,Churned,Idris Cherotich,Kiambu
+822,Moses Oduor,Ruai,11,2026-04-13,High Value,Mercy Kamau,Kiambu
+823,Ruth Abdalla,Ruai,9,2026-06-26,At Risk,Eng Ronald Mutuku,Kiambu
+824,Mrs Rachael Kennedy,Mathare,6,2026-06-28,High Value,Emmanuel Makori,Nairobi East
+825,Wambui Waweru,Ruai,4,2026-06-01,High Value,Benson Mohamed,Kiambu
+826,Paul Wanjala,Kibera,6,2026-07-19,At Risk,Emmanuel Makori,Nairobi East
+827,Kiprono Maina,Ruai,5,2026-05-05,High Value,Christine Ndirangu,Nairobi West
+828,Mercyline Kimathi,Kawangware,15,2026-03-08,High Value,Idris Cherotich,Kiambu
+829,Hon Ruth Onyango,Mathare,1,2026-06-23,At Risk,James Kigen,Kiambu
+830,Benedict Maalim,Kibera,11,2026-06-26,High Value,Mercy Kamau,Kiambu
+831,Otieno Waweru,Kawangware,14,2026-03-05,At Risk,Ms Judith Thuku,Nairobi East
+832,Ms Beatrice Sila,Kibera,13,2026-05-23,High Value,Odhiambo Juma,Kiambu
+833,Ibrahim Chirchir,Ruai,1,2026-02-10,At Risk,James Kigen,Kiambu
+834,Hon Njagi Wanjohi,Kawangware,16,2026-01-20,Churned,Winfred Mwangi,Nairobi West
+835,Daniel Onyango,Mathare,8,2026-03-13,High Value,Anna Otieno,Nairobi East
+836,Esther Korir,Kibera,18,2026-04-14,At Risk,Prof Njenga Mwendwa,Nairobi East
+837,Maureen Kioko,Kibera,15,2026-05-27,High Value,Idris Cherotich,Kiambu
+838,Linet Rono,Kibera,16,2026-01-31,High Value,Winfred Mwangi,Nairobi West
+839,Kenneth Muia,Kibera,4,2026-01-10,High Value,Benson Mohamed,Kiambu
+840,Jimmy Njeri,Kawangware,3,2026-06-08,At Risk,Harrison Kuria,Nairobi East
+841,Janet Abdi,Kawangware,17,2026-06-17,High Value,Edith Wakio,Nairobi East
+842,Pastor Nelly Yusuf,Kawangware,12,2026-02-27,At Risk,Rev Kyalo Khisa,Kiambu
+843,Janet Wafula,Kawangware,18,2026-06-03,At Risk,Prof Njenga Mwendwa,Nairobi East
+844,Sis Sheila Kiplagat,Mathare,15,2026-07-14,High Value,Idris Cherotich,Kiambu
+845,Philip Kimeu,Kawangware,1,2026-06-12,High Value,James Kigen,Kiambu
+846,William Ochieng,Mathare,4,2026-02-12,High Value,Benson Mohamed,Kiambu
+847,Virginia Ahmed,Mathare,14,2026-06-06,High Value,Ms Judith Thuku,Nairobi East
+848,Lilian Kiplangat,Ruai,4,2026-04-11,Churned,Benson Mohamed,Kiambu
+849,Everline Nekesa,Kibera,7,2026-01-28,At Risk,Julius Mutai,Nairobi East
+850,Fr Benjamin Onyango,Mathare,19,2026-04-26,High Value,Kenneth Wanyonyi,Nairobi East
+851,Ann Musyoki,Ruai,16,2026-07-08,High Value,Winfred Mwangi,Nairobi West
+852,Sis Naomy Mwangi,Mathare,19,2026-05-11,High Value,Kenneth Wanyonyi,Nairobi East
+853,Jackson Ahmed,Kawangware,5,2026-06-18,High Value,Christine Ndirangu,Nairobi West
+854,Ms Regina Mwangangi,Mathare,17,2026-04-18,Churned,Edith Wakio,Nairobi East
+855,Purity Omweri,Ruai,9,2026-03-29,High Value,Eng Ronald Mutuku,Kiambu
+856,Michael Muindi,Kawangware,5,2026-06-04,High Value,Christine Ndirangu,Nairobi West
+857,Gladys Shariff,Mathare,18,2026-07-02,Churned,Prof Njenga Mwendwa,Nairobi East
+858,Prof Paul Njau,Kawangware,7,2026-07-02,High Value,Julius Mutai,Nairobi East
+859,Isaac Jepchirchir,Kawangware,5,2026-06-16,Churned,Christine Ndirangu,Nairobi West
+860,Benard Mukami,Ruai,4,2026-05-24,At Risk,Benson Mohamed,Kiambu
+861,Prof Davis Muinde,Kibera,18,2026-04-19,High Value,Prof Njenga Mwendwa,Nairobi East
+862,Isaac Barasa,Kibera,1,2026-01-14,High Value,James Kigen,Kiambu
+863,Ibrahim Munguti,Kawangware,7,2026-02-11,High Value,Julius Mutai,Nairobi East
+864,Joyce Simiyu,Mathare,5,2026-06-26,At Risk,Christine Ndirangu,Nairobi West
+865,Bishop Bryan Were,Mathare,18,2026-04-26,High Value,Prof Njenga Mwendwa,Nairobi East
+866,Esther Chepchirchir,Kibera,18,2026-05-11,High Value,Prof Njenga Mwendwa,Nairobi East
+867,Mrs Jamila Nyang'au,Kibera,13,2026-06-25,High Value,Odhiambo Juma,Kiambu
+868,Irine Hassan,Ruai,1,2026-02-21,At Risk,James Kigen,Kiambu
+869,Rosemary Rashid,Kawangware,8,2026-06-30,Churned,Anna Otieno,Nairobi East
+870,Pastor Philip Chepngeno,Mathare,19,2026-06-04,High Value,Kenneth Wanyonyi,Nairobi East
+871,Stella Chelangat,Mathare,10,2026-06-24,High Value,Caroline Wangila,Nairobi East
+872,Salome Thoya,Kibera,6,2026-01-31,At Risk,Emmanuel Makori,Nairobi East
+873,Naomi Chepchirchir,Mathare,14,2026-03-09,High Value,Ms Judith Thuku,Nairobi East
+874,Opiyo Chepkoech,Ruai,19,2026-01-02,At Risk,Kenneth Wanyonyi,Nairobi East
+875,Evans Otieno,Kibera,5,2026-03-24,High Value,Christine Ndirangu,Nairobi West
+876,Dr Musa Nyaga,Kawangware,20,2026-03-19,At Risk,Hon Lucy Simiyu,Nairobi East
+877,Ronald Matheka,Mathare,3,2026-03-23,At Risk,Harrison Kuria,Nairobi East
+878,Bishop Robert Nyambu,Ruai,6,2026-05-10,High Value,Emmanuel Makori,Nairobi East
+879,Prof Samson Wangui,Mathare,18,2026-01-24,High Value,Prof Njenga Mwendwa,Nairobi East
+880,Rose Chepngeno,Kawangware,7,2026-03-26,At Risk,Julius Mutai,Nairobi East
+881,Cornelius Musyimi,Ruai,7,2026-06-08,Churned,Julius Mutai,Nairobi East
+882,Rodgers Mwangi,Kibera,18,2026-06-16,At Risk,Prof Njenga Mwendwa,Nairobi East
+883,Kipkoech Mutinda,Mathare,12,2026-06-14,High Value,Rev Kyalo Khisa,Kiambu
+884,Velma Wanjiku,Kibera,2,2026-03-24,At Risk,Caroline Kanini,Nairobi East
+885,John Misiko,Kibera,13,2026-07-05,High Value,Odhiambo Juma,Kiambu
+886,Chepkoech Cheboi,Ruai,17,2026-04-06,At Risk,Edith Wakio,Nairobi East
+887,Simon Kimaiyo,Kawangware,16,2026-06-16,High Value,Winfred Mwangi,Nairobi West
+888,Mercy Nyongesa,Kibera,17,2026-01-25,High Value,Edith Wakio,Nairobi East
+889,Cynthia Esinyen,Ruai,3,2026-06-11,High Value,Harrison Kuria,Nairobi East
+890,Faith Ondieki,Kibera,4,2026-06-29,High Value,Benson Mohamed,Kiambu
+891,Wekesa Adan,Kibera,5,2026-07-03,High Value,Christine Ndirangu,Nairobi West
+892,David Kamau,Kibera,3,2026-02-15,High Value,Harrison Kuria,Nairobi East
+893,Hellen Hassan,Ruai,19,2026-03-08,At Risk,Kenneth Wanyonyi,Nairobi East
+894,Winnie Kemboi,Kibera,15,2026-04-21,At Risk,Idris Cherotich,Kiambu
+895,Gloria Muhonja,Kibera,13,2026-05-17,At Risk,Odhiambo Juma,Kiambu
+896,Pastor Ezekiel Muriuki,Kibera,19,2026-01-19,High Value,Kenneth Wanyonyi,Nairobi East
+897,Brenda Bosire,Kibera,10,2026-03-19,At Risk,Caroline Wangila,Nairobi East
+898,Sharon Chepkoech,Ruai,10,2026-04-23,At Risk,Caroline Wangila,Nairobi East
+899,Elizabeth Munyoki,Mathare,1,2026-05-17,High Value,James Kigen,Kiambu
+900,Eng Duncan Kwamboka,Mathare,13,2026-05-20,At Risk,Odhiambo Juma,Kiambu
+901,Emily Otieno,Kawangware,10,2026-07-06,At Risk,Caroline Wangila,Nairobi East
+902,Kelvin Njoki,Kibera,1,2026-05-23,High Value,James Kigen,Kiambu
+903,Stella Atieno,Kibera,2,2026-06-02,High Value,Caroline Kanini,Nairobi East
+904,Pastor Rukia Ali,Mathare,10,2026-07-09,High Value,Caroline Wangila,Nairobi East
+905,Elizabeth Juma,Mathare,14,2026-05-12,Churned,Ms Judith Thuku,Nairobi East
+906,Joshua Mutahi,Kibera,6,2026-03-06,High Value,Emmanuel Makori,Nairobi East
+907,Dr Nancy Gatwiri,Ruai,6,2026-05-26,At Risk,Emmanuel Makori,Nairobi East
+908,Damaris Okello,Kawangware,18,2026-06-21,High Value,Prof Njenga Mwendwa,Nairobi East
+909,Vincent Dida,Kawangware,4,2026-05-29,High Value,Benson Mohamed,Kiambu
+910,Habiba Njiru,Kibera,12,2026-06-17,High Value,Rev Kyalo Khisa,Kiambu
+911,Lucy Mumo,Ruai,10,2026-02-19,At Risk,Caroline Wangila,Nairobi East
+912,Rael Koech,Mathare,15,2026-06-18,High Value,Idris Cherotich,Kiambu
+913,Zipporah Rop,Mathare,19,2026-03-22,High Value,Kenneth Wanyonyi,Nairobi East
+914,Pauline Onyango,Ruai,1,2026-02-26,High Value,James Kigen,Kiambu
+915,Elvis Maina,Ruai,9,2026-02-04,At Risk,Eng Ronald Mutuku,Kiambu
+916,Chepkemoi Wanga,Ruai,15,2026-07-18,High Value,Idris Cherotich,Kiambu
+917,Brenda Kiptanui,Kibera,18,2026-06-15,High Value,Prof Njenga Mwendwa,Nairobi East
+918,Hon Halima Njeri,Mathare,9,2026-02-05,Churned,Eng Ronald Mutuku,Kiambu
+919,Ryan Muigai,Kibera,9,2026-06-10,At Risk,Eng Ronald Mutuku,Kiambu
+920,Leah Otieno,Ruai,1,2026-06-11,At Risk,James Kigen,Kiambu
+921,Faith Odhiambo,Kawangware,19,2026-01-10,High Value,Kenneth Wanyonyi,Nairobi East
+922,Pastor Joel Mulwa,Mathare,18,2026-05-19,Churned,Prof Njenga Mwendwa,Nairobi East
+923,Johnson Rono,Kawangware,12,2026-07-17,High Value,Rev Kyalo Khisa,Kiambu
+924,Ms Judy Kiplangat,Ruai,5,2026-05-11,High Value,Christine Ndirangu,Nairobi West
+925,Lilian Nyambura,Mathare,12,2026-06-19,High Value,Rev Kyalo Khisa,Kiambu
+926,Erastus Vaati,Mathare,17,2026-02-10,High Value,Edith Wakio,Nairobi East
+927,Miriam Waweru,Ruai,16,2026-01-11,Churned,Winfred Mwangi,Nairobi West
+928,Yussuf Makori,Kibera,8,2026-04-05,High Value,Anna Otieno,Nairobi East
+929,Brian Kipkemboi,Ruai,7,2026-04-03,High Value,Julius Mutai,Nairobi East
+930,Emanuel Mutua,Kawangware,15,2026-01-11,Churned,Idris Cherotich,Kiambu
+931,Mercy Gitau,Kawangware,4,2026-05-14,At Risk,Benson Mohamed,Kiambu
+932,Christopher Odhiambo,Ruai,9,2026-05-26,High Value,Eng Ronald Mutuku,Kiambu
+933,Mutinda Kirwa,Kawangware,13,2026-06-17,High Value,Odhiambo Juma,Kiambu
+934,Mary Abdi,Ruai,13,2026-02-27,Churned,Odhiambo Juma,Kiambu
+935,Jane Busienei,Ruai,12,2026-03-30,At Risk,Rev Kyalo Khisa,Kiambu
+936,Hussein Ndiritu,Mathare,20,2026-02-05,High Value,Hon Lucy Simiyu,Nairobi East
+937,Jane Juma,Mathare,8,2026-06-14,High Value,Anna Otieno,Nairobi East
+938,Hon Barasa Onyango,Kibera,5,2026-04-03,High Value,Christine Ndirangu,Nairobi West
+939,Rose Mwaura,Ruai,8,2026-03-26,High Value,Anna Otieno,Nairobi East
+940,Peter Naliaka,Ruai,16,2026-06-01,High Value,Winfred Mwangi,Nairobi West
+941,Ouma Kipkorir,Mathare,1,2026-02-02,High Value,James Kigen,Kiambu
+942,Edwin Awino,Mathare,5,2026-01-11,At Risk,Christine Ndirangu,Nairobi West
+943,Ibrahim Wanjiku,Ruai,2,2026-02-16,High Value,Caroline Kanini,Nairobi East
+944,Dr Kipchumba Yegon,Kawangware,20,2026-06-13,Churned,Hon Lucy Simiyu,Nairobi East
+945,Christine Mugo,Ruai,3,2026-06-05,High Value,Harrison Kuria,Nairobi East
+946,Evalyne Otieno,Mathare,6,2026-04-16,High Value,Emmanuel Makori,Nairobi East
+947,Joan Mbugua,Kawangware,19,2026-02-16,At Risk,Kenneth Wanyonyi,Nairobi East
+948,Grace Richard,Kibera,6,2026-03-29,At Risk,Emmanuel Makori,Nairobi East
+949,Damaris Nur,Kibera,8,2026-02-03,High Value,Anna Otieno,Nairobi East
+950,Wanjala Kimani,Mathare,7,2026-05-10,High Value,Julius Mutai,Nairobi East
+951,Alice Chelimo,Kibera,20,2026-05-02,High Value,Hon Lucy Simiyu,Nairobi East
+952,Anyango Opiyo,Ruai,18,2026-01-31,High Value,Prof Njenga Mwendwa,Nairobi East
+953,Florence Wangare,Ruai,5,2026-05-19,Churned,Christine Ndirangu,Nairobi West
+954,Caroline Karisa,Ruai,17,2026-01-12,High Value,Edith Wakio,Nairobi East
+955,Jerono Maina,Kawangware,8,2026-05-04,Churned,Anna Otieno,Nairobi East
+956,Njenga Munyoki,Kibera,19,2026-07-14,At Risk,Kenneth Wanyonyi,Nairobi East
+957,Jackline Chemutai,Kibera,14,2026-05-03,High Value,Ms Judith Thuku,Nairobi East
+958,Cynthia Chebet,Kawangware,10,2026-05-20,High Value,Caroline Wangila,Nairobi East
+959,Hon Isaiah Abdullahi,Kibera,7,2026-07-10,High Value,Julius Mutai,Nairobi East
+960,Pastor Eddah Hamisi,Kawangware,17,2026-06-17,High Value,Edith Wakio,Nairobi East
+961,Kipkemoi Kamande,Kawangware,14,2026-02-09,High Value,Ms Judith Thuku,Nairobi East
+962,Elizabeth Kung'u,Kawangware,9,2026-04-19,Churned,Eng Ronald Mutuku,Kiambu
+963,Christine Wangari,Mathare,20,2026-06-24,High Value,Hon Lucy Simiyu,Nairobi East
+964,Mr Kiplimo Otieno,Mathare,14,2026-05-23,High Value,Ms Judith Thuku,Nairobi East
+965,Felix Mwirigi,Kawangware,12,2026-05-04,High Value,Rev Kyalo Khisa,Kiambu
+966,Sharon Issack,Mathare,19,2026-06-30,High Value,Kenneth Wanyonyi,Nairobi East
+967,Alice Gichohi,Kibera,4,2026-04-25,At Risk,Benson Mohamed,Kiambu
+968,Rosemary Ali,Kibera,7,2026-03-28,High Value,Julius Mutai,Nairobi East
+969,Patience Okumu,Kibera,6,2026-06-12,High Value,Emmanuel Makori,Nairobi East
+970,Feisal Nyaga,Kibera,5,2026-06-03,High Value,Christine Ndirangu,Nairobi West
+971,David Kamau,Kibera,3,2026-04-05,High Value,Harrison Kuria,Nairobi East
+972,Veronica Ngugi,Kawangware,13,2026-04-13,Churned,Odhiambo Juma,Kiambu
+973,Wafula Munene,Ruai,20,2026-07-18,High Value,Hon Lucy Simiyu,Nairobi East
+974,Christine Kibet,Kawangware,15,2026-06-18,High Value,Idris Cherotich,Kiambu
+975,Rev Irine Sifuna,Mathare,7,2026-06-03,High Value,Julius Mutai,Nairobi East
+976,Pastor Lilian Ochieng,Mathare,20,2026-01-10,High Value,Hon Lucy Simiyu,Nairobi East
+977,Esther Muigai,Ruai,1,2026-01-23,Churned,James Kigen,Kiambu
+978,Jane Wanjiku,Mathare,12,2026-04-14,At Risk,Rev Kyalo Khisa,Kiambu
+979,Otieno Juma,Kibera,17,2026-06-30,High Value,Edith Wakio,Nairobi East
+980,Eng Vivian Chepkorir,Kawangware,18,2026-05-24,High Value,Prof Njenga Mwendwa,Nairobi East
+981,Dr David Ouko,Mathare,12,2026-03-12,Churned,Rev Kyalo Khisa,Kiambu
+982,Anyango Kiplimo,Kawangware,15,2026-05-28,Churned,Idris Cherotich,Kiambu
+983,Caroline Chebii,Kibera,6,2026-01-28,High Value,Emmanuel Makori,Nairobi East
+984,Mercy Adhiambo,Kawangware,17,2026-01-30,High Value,Edith Wakio,Nairobi East
+985,Rev Maureen Kwamboka,Ruai,18,2026-05-28,At Risk,Prof Njenga Mwendwa,Nairobi East
+986,Serah Njeri,Kawangware,13,2026-07-17,High Value,Odhiambo Juma,Kiambu
+987,Pastor Damaris Kipngetich,Ruai,15,2026-05-31,At Risk,Idris Cherotich,Kiambu
+988,Lydia Opondo,Mathare,4,2026-04-08,High Value,Benson Mohamed,Kiambu
+989,Esther Odhiambo,Kibera,8,2026-04-16,At Risk,Anna Otieno,Nairobi East
+990,Prof Daniel Bashir,Kawangware,9,2026-01-24,High Value,Eng Ronald Mutuku,Kiambu
+991,Ms Amina Njuguna,Kawangware,3,2026-02-15,High Value,Harrison Kuria,Nairobi East
+992,Dr John Maina,Mathare,12,2026-05-27,High Value,Rev Kyalo Khisa,Kiambu
+993,Jackson Hassan,Mathare,7,2026-02-21,High Value,Julius Mutai,Nairobi East
+994,Rev Samuel Mitei,Kawangware,9,2026-02-21,High Value,Eng Ronald Mutuku,Kiambu
+995,Jane Noor,Ruai,5,2026-01-31,At Risk,Christine Ndirangu,Nairobi West
+996,Pastor Samson Mbugua,Ruai,20,2026-05-19,High Value,Hon Lucy Simiyu,Nairobi East
+997,Dr Beatrice Nzau,Kawangware,12,2026-05-07,At Risk,Rev Kyalo Khisa,Kiambu
+998,Lilian Mbatha,Kawangware,16,2026-07-15,High Value,Winfred Mwangi,Nairobi West
+999,Yvonne Kerubo,Kibera,13,2026-05-28,High Value,Odhiambo Juma,Kiambu
+1000,Alex Kirui,Kibera,17,2026-05-03,At Risk,Edith Wakio,Nairobi East
